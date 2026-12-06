@@ -18,12 +18,16 @@
 }
 
 body {
+    display: flex;
+    min-height: 100vh;
+    flex-direction: column;
     margin: 0;
 
     background-color: var(--page-body);
 }
 
 main {
+    flex: 1;
     margin: 0 20px;
 }
 
