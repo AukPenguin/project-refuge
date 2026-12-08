@@ -89,6 +89,12 @@ footer {
     align-items: center;
 
     gap: 12px 20px;
+
+    .selected {
+        padding: 6px 8px;
+        border-radius: 12px;
+        background-color: blueviolet;
+    }
 }
 
 

@@ -1,3 +1,4 @@
+<!DOCTYPE html>
 <html lang="fr">
     <head>
         <meta charset="UTF-8">
@@ -5,19 +6,20 @@
         <title>Refuges&amp;Compagnons</title>
         <link rel="icon" href="../assets/favicon.ico" type="image/x-icon">
         <link rel="stylesheet" href="../style.css">
-        <link rel="stylesheet" href="categories.css">
+        <link rel="stylesheet" href="animeaux.css">
     </head>
 
 
     <body>
 
         <header>
-            <a class="Logo-wrapper" href="#">
+            <a class="Logo-wrapper" href="../index.html">
                 <img class="logo" src="../assets/logo/logo-refuge.png" alt="Logo Refuges&Compagnons">
                 <span>Refuges&amp;Compagnons</span>
             </a>
             <nav class="nav-menu">
                 <a href="../index.html">Home</a>
+                <a href="animeaux.html" class="selected">Animeaux</a>
                 <a href="refuges.html">Refuges</a>
                 <a href="a-propos.html">A propos</a>
             </nav>
@@ -52,6 +54,17 @@
 
 
 
+                                        <!-- Defining svg paths to call -->
+                <svg width="0" height="0" style="position: absolute">
+                    <defs>
+                        <path id="burger-menu" stroke="black" stroke-width="1" vector-effect="non-scaling-stroke" shape-rendering="crispEdges" 
+                            d="M 100 -15 l -200 0 m 0 15 l 200 0 m 0 15 l -200 0"
+                        />
+                        <path id="burger-menu-close" stroke="black" strokw-width="1" vector-effect="non-scaling-stroke" shape-rendering="crispEdges"
+                            d="M 100 -100 l -200 200 m 0 -200 l 200 200"
+                        />
+                    </defs>
+                </svg>
 
 
 
@@ -136,7 +149,7 @@
 
                 <div class="animals-view">
 
-                    <button class="button-back">← Catégories</button>
+                    <button class="button-back" type="reset">← Catégories</button>
 
                         <!-- ****    Section Chiens     **** \-->
                     <section class="animal-section" data-category="chiens">
@@ -145,12 +158,17 @@
 
                         <div class="animal-layout">
                             <input class="filters-toggle" type="checkbox" id="filters-chiens">
-                            <label class="filters-burger" for="filters-chiens">☰ Filtres</label>
+                            <label class="filters-burger" for="filters-chiens">
+                                <svg width="15px" height="13px" viewBox="-20 -20 40 40"><use href="#burger-menu"/></svg>
+                                &nbsp;Filtres
+                            </label>
                             <label class="filters-backdrop" for="filters-chiens"></label>
 
                                 <!-- Carte des filtres -->
                             <aside class="filters-card">
-                                <label class="filters-close" for="filters-chiens">✕</label>
+                                <label class="filters-close" for="filters-chiens">
+                                    <svg width="15px" height="15px" viewBox="-20 -20 40 40"><use href="#burger-menu-close"/></svg>
+                                </label>
                                 <fieldset>
                                     <legend>Filtres</legend>
                                     <label class="filter-option"><input class="filter-1" type="checkbox"> Filtre chiens 1</label>
@@ -224,11 +242,15 @@
 
                         <div class="animal-layout">
                             <input class="filters-toggle" type="checkbox" id="filters-chats">
-                            <label class="filters-burger" for="filters-chats">☰ Filtres</label>
+                            <label class="filters-burger" for="filters-chats">
+                                <svg width="15px" height="13px" viewBox="-20 -20 40 40"><use href="#burger-menu"/></svg>
+                                &nbsp;Filtres</label>
                             <label class="filters-backdrop" for="filters-chats"></label>
 
                             <aside class="filters-card">
-                                <label class="filters-close" for="filters-chats">✕</label>
+                                <label class="filters-close" for="filters-chats">
+                                    <svg width="15px" height="15px" viewBox="-20 -20 40 40"><use href="#burger-menu-close"/></svg>
+                                </label>
                                 <fieldset>
                                     <legend>Filtres</legend>
                                     <label class="filter-option"><input class="filter-1" type="checkbox"> Filtre chats 1</label>
@@ -296,11 +318,15 @@
 
                         <div class="animal-layout">
                             <input class="filters-toggle" type="checkbox" id="filters-lapins">
-                            <label class="filters-burger" for="filters-lapins">☰ Filtres</label>
+                            <label class="filters-burger" for="filters-lapins">
+                                <svg width="15px" height="13px" viewBox="-20 -20 40 40"><use href="#burger-menu"/></svg>
+                                &nbsp;Filtres</label></label>
                             <label class="filters-backdrop" for="filters-lapins"></label>
 
                             <aside class="filters-card">
-                                <label class="filters-close" for="filters-lapins">✕</label>
+                                <label class="filters-close" for="filters-lapins">
+                                    <svg width="15px" height="15px" viewBox="-20 -20 40 40"><use href="#burger-menu-close"/></svg>
+                                </label>
                                 <fieldset>
                                     <legend>Filtres</legend>
                                     <label class="filter-option"><input class="filter-1" type="checkbox"> Filtre lapins 1</label>
@@ -368,11 +394,15 @@
 
                         <div class="animal-layout">
                             <input class="filters-toggle" type="checkbox" id="filters-oiseaux">
-                            <label class="filters-burger" for="filters-oiseaux">☰ Filtres</label>
+                            <label class="filters-burger" for="filters-oiseaux">
+                                <svg width="15px" height="13px" viewBox="-20 -20 40 40"><use href="#burger-menu"/></svg>
+                                &nbsp;Filtres</label></label>
                             <label class="filters-backdrop" for="filters-oiseaux"></label>
 
                             <aside class="filters-card">
-                                <label class="filters-close" for="filters-oiseaux">✕</label>
+                                <label class="filters-close" for="filters-oiseaux">
+                                    <svg width="15px" height="15px" viewBox="-20 -20 40 40"><use href="#burger-menu-close"/></svg>
+                                </label>
                                 <fieldset>
                                     <legend>Filtres</legend>
                                     <label class="filter-option"><input class="filter-1" type="checkbox"> Filtre oiseaux 1</label>
@@ -440,11 +470,15 @@
 
                         <div class="animal-layout">
                             <input class="filters-toggle" type="checkbox" id="filters-lezards">
-                            <label class="filters-burger" for="filters-lezards">☰ Filtres</label>
+                            <label class="filters-burger" for="filters-lezards">
+                                <svg width="15px" height="13px" viewBox="-20 -20 40 40"><use href="#burger-menu"/></svg>
+                                &nbsp;Filtres</label></label>
                             <label class="filters-backdrop" for="filters-lezards"></label>
 
                             <aside class="filters-card">
-                                <label class="filters-close" for="filters-lezards">✕</label>
+                                <label class="filters-close" for="filters-lezards">
+                                    <svg width="15px" height="15px" viewBox="-20 -20 40 40"><use href="#burger-menu-close"/></svg>s
+                                </label>
                                 <fieldset>
                                     <legend>Filtres</legend>
                                     <label class="filter-option"><input class="filter-1" type="checkbox"> Filtre lézards 1</label>
@@ -512,11 +546,15 @@
 
                         <div class="animal-layout">
                             <input class="filters-toggle" type="checkbox" id="filters-canards">
-                            <label class="filters-burger" for="filters-canards">☰ Filtres</label>
+                            <label class="filters-burger" for="filters-canards">
+                                <svg width="15px" height="13px" viewBox="-20 -20 40 40"><use href="#burger-menu"/></svg>
+                                &nbsp;Filtres</label></label>
                             <label class="filters-backdrop" for="filters-canards"></label>
 
                             <aside class="filters-card">
-                                <label class="filters-close" for="filters-canards">✕</label>
+                                <label class="filters-close" for="filters-canards">
+                                    <svg width="15px" height="15px" viewBox="-20 -20 40 40"><use href="#burger-menu-close"/></svg>
+                                </label>
                                 <fieldset>
                                     <legend>Filtres</legend>
                                     <label class="filter-option"><input class="filter-1" type="checkbox"> Filtre canards 1</label>
@@ -584,11 +622,15 @@
 
                         <div class="animal-layout">
                             <input class="filters-toggle" type="checkbox" id="filters-cheval">
-                            <label class="filters-burger" for="filters-cheval">☰ Filtres</label>
+                            <label class="filters-burger" for="filters-cheval">
+                                <svg width="15px" height="13px" viewBox="-20 -20 40 40"><use href="#burger-menu"/></svg>
+                                &nbsp;Filtres</label></label>
                             <label class="filters-backdrop" for="filters-cheval"></label>
 
                             <aside class="filters-card">
-                                <label class="filters-close" for="filters-cheval">✕</label>
+                                <label class="filters-close" for="filters-cheval">
+                                    <svg width="15px" height="15px" viewBox="-20 -20 40 40"><use href="#burger-menu-close"/></svg>
+                                </label>
                                 <fieldset>
                                     <legend>Filtres</legend>
                                     <label class="filter-option"><input class="filter-1" type="checkbox"> Filtre cheval 1</label>
@@ -656,11 +698,15 @@
 
                         <div class="animal-layout">
                             <input class="filters-toggle" type="checkbox" id="filters-chevres">
-                            <label class="filters-burger" for="filters-chevres">☰ Filtres</label>
+                            <label class="filters-burger" for="filters-chevres">
+                                <svg width="15px" height="13px" viewBox="-20 -20 40 40"><use href="#burger-menu"/></svg>
+                                &nbsp;Filtres</label></label>
                             <label class="filters-backdrop" for="filters-chevres"></label>
 
                             <aside class="filters-card">
-                                <label class="filters-close" for="filters-chevres">✕</label>
+                                <label class="filters-close" for="filters-chevres">
+                                    <svg width="15px" height="15px" viewBox="-20 -20 40 40"><use href="#burger-menu-close"/></svg>
+                                </label>
                                 <fieldset>
                                     <legend>Filtres</legend>
                                     <label class="filter-option"><input class="filter-1" type="checkbox"> Filtre chèvres 1</label>
