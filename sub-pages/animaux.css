@@ -220,7 +220,7 @@
     display: block;
 }
 
-.animal-section + .animal-section {
+.animal-section {
     margin-top: 32px;
 }
 

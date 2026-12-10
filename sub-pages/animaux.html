@@ -145,18 +145,18 @@
                         
                     </ul>
                 </section>
-
+                
                 <div class="animals-view">
-
+                    <form class="animals-filtering">
+                    
                     <button class="button-back" type="reset">← Catégories</button>
-
-
-                    <form name="form-chiens">
-                            <!-- ****    Section Chiens     **** \-->
-                        <section class="animal-section" data-category="chiens">
-
-                            <h2>Chiens</h2>
-
+                    
+                    
+                    <!-- ****    Section Chiens     **** \-->
+                    <section class="animal-section" data-category="chiens">
+                        
+                        <h2>Chiens</h2>
+                        
                             <div class="animal-layout">
                                 <input class="filters-toggle" type="checkbox" id="filters-chiens">
                                 <label class="filters-burger" for="filters-chiens">
@@ -236,576 +236,569 @@
 
                             </div>
                             
-                        </section>
-                    </form>
+                        <!-- </form> -->
+                    </section>
 
-                    <form name="form-chats">
-                        <section class="animal-section" data-category="chats">
+                    <section class="animal-section" data-category="chats">
 
-                            <h2>Chats</h2>
+                        <h2>Chats</h2>
 
-                            <div class="animal-layout">
-                                <input class="filters-toggle" type="checkbox" id="filters-chats">
-                                <label class="filters-burger" for="filters-chats">
-                                    <svg width="15px" height="13px" viewBox="-20 -20 40 40"><use href="#burger-menu"/></svg>
-                                    &nbsp;Filtres</label>
-                                <label class="filters-backdrop" for="filters-chats"></label>
+                        <div class="animal-layout">
+                            <input class="filters-toggle" type="checkbox" id="filters-chats">
+                            <label class="filters-burger" for="filters-chats">
+                                <svg width="15px" height="13px" viewBox="-20 -20 40 40"><use href="#burger-menu"/></svg>
+                                &nbsp;Filtres
+                            </label>
+                            <label class="filters-backdrop" for="filters-chats"></label>
 
-                                <aside class="filters-card">
-                                    <label class="filters-close" for="filters-chats">
-                                        <svg width="15px" height="15px" viewBox="-20 -20 40 40"><use href="#burger-menu-close"/></svg>
-                                    </label>
-                                    <fieldset>
-                                        <legend>Filtres</legend>
-                                        <label class="filter-option"><input class="filter-1" type="checkbox" form="filters-form-chats"> Filtre chats 1</label>
-                                        <label class="filter-option"><input class="filter-2" type="checkbox" form="filters-form-chats"> Filtre chats 2</label>
-                                    </fieldset>
-                                    <button type="reset" class="reset-filters" form="filters-form-chats">Reset</button>
-                                </aside>
+                            <aside class="filters-card">
+                                <label class="filters-close" for="filters-chats">
+                                    <svg width="15px" height="15px" viewBox="-20 -20 40 40"><use href="#burger-menu-close"/></svg>
+                                </label>
+                                <fieldset>
+                                    <legend>Filtres</legend>
+                                    <label class="filter-option"><input class="filter-1" type="checkbox" form="filters-form-chats"> Filtre chats 1</label>
+                                    <label class="filter-option"><input class="filter-2" type="checkbox" form="filters-form-chats"> Filtre chats 2</label>
+                                </fieldset>
+                                <button type="reset" class="reset-filters" form="filters-form-chats">Reset</button>
+                            </aside>
 
-                                <div class="featured-animals">
-                                    <article class="animal-card tag-1 tag-2">
-                                        <div class="animal-card-media">Image placeholder</div>
-                                        <div class="animal-card-info">
-                                            <h3>Chat 1</h3>
-                                            <p>Refuge : Refuge placeholder</p>
-                                            <p class="animal-details">Details supplementaire placeholder</p>
-                                        </div>
-                                        <button type="button">Plus d'infos</button>
-                                    </article>
+                            <div class="featured-animals">
+                                <article class="animal-card tag-1 tag-2">
+                                    <div class="animal-card-media">Image placeholder</div>
+                                    <div class="animal-card-info">
+                                        <h3>Chat 1</h3>
+                                        <p>Refuge : Refuge placeholder</p>
+                                        <p class="animal-details">Details supplementaire placeholder</p>
+                                    </div>
+                                    <button type="button">Plus d'infos</button>
+                                </article>
 
-                                    <article class="animal-card tag-1">
-                                        <div class="animal-card-media">Image placeholder</div>
-                                        <div class="animal-card-info">
-                                            <h3>Chat 2</h3>
-                                            <p>Refuge : Refuge placeholder</p>
-                                            <p class="animal-details">Details supplementaire placeholder</p>
-                                        </div>
-                                        <button type="button">Plus d'infos</button>
-                                    </article>
+                                <article class="animal-card tag-1">
+                                    <div class="animal-card-media">Image placeholder</div>
+                                    <div class="animal-card-info">
+                                        <h3>Chat 2</h3>
+                                        <p>Refuge : Refuge placeholder</p>
+                                        <p class="animal-details">Details supplementaire placeholder</p>
+                                    </div>
+                                    <button type="button">Plus d'infos</button>
+                                </article>
 
-                                    <article class="animal-card tag-2">
-                                        <div class="animal-card-media">Image placeholder</div>
-                                        <div class="animal-card-info">
-                                            <h3>Chat 3</h3>
-                                            <p>Refuge : Refuge placeholder</p>
-                                            <p class="animal-details">Details supplementaire placeholder</p>
-                                        </div>
-                                        <button type="button">Plus d'infos</button>
-                                    </article>
+                                <article class="animal-card tag-2">
+                                    <div class="animal-card-media">Image placeholder</div>
+                                    <div class="animal-card-info">
+                                        <h3>Chat 3</h3>
+                                        <p>Refuge : Refuge placeholder</p>
+                                        <p class="animal-details">Details supplementaire placeholder</p>
+                                    </div>
+                                    <button type="button">Plus d'infos</button>
+                                </article>
 
-                                    <article class="animal-card">
-                                        <div class="animal-card-media">Image placeholder</div>
-                                        <div class="animal-card-info">
-                                            <h3>Chat 4</h3>
-                                            <p>Refuge : Refuge placeholder</p>
-                                            <p class="animal-details">Details supplementaire placeholder</p>
-                                        </div>
-                                        <button type="button">Plus d'infos</button>
-                                    </article>
+                                <article class="animal-card">
+                                    <div class="animal-card-media">Image placeholder</div>
+                                    <div class="animal-card-info">
+                                        <h3>Chat 4</h3>
+                                        <p>Refuge : Refuge placeholder</p>
+                                        <p class="animal-details">Details supplementaire placeholder</p>
+                                    </div>
+                                    <button type="button">Plus d'infos</button>
+                                </article>
 
-                                    <article class="animal-card tag-1">
-                                        <div class="animal-card-media">Image placeholder</div>
-                                        <div class="animal-card-info">
-                                            <h3>Chat 5</h3>
-                                            <p>Refuge : Refuge placeholder</p>
-                                            <p class="animal-details">Details supplementaire placeholder</p>
-                                        </div>
-                                        <button type="button">Plus d'infos</button>
-                                    </article>
-                                </div>
+                                <article class="animal-card tag-1">
+                                    <div class="animal-card-media">Image placeholder</div>
+                                    <div class="animal-card-info">
+                                        <h3>Chat 5</h3>
+                                        <p>Refuge : Refuge placeholder</p>
+                                        <p class="animal-details">Details supplementaire placeholder</p>
+                                    </div>
+                                    <button type="button">Plus d'infos</button>
+                                </article>
                             </div>
-                        </section>
-                    </form>
-                    
-                    <form name="form-lapins">
-                        <section class="animal-section" data-category="lapins">
+                        </div>
+                    </section>
+                
+                    <section class="animal-section" data-category="lapins">
 
-                            <h2>Lapins</h2>
+                        <h2>Lapins</h2>
 
-                            <div class="animal-layout">
-                                <input class="filters-toggle" type="checkbox" id="filters-lapins">
-                                <label class="filters-burger" for="filters-lapins">
-                                    <svg width="15px" height="13px" viewBox="-20 -20 40 40"><use href="#burger-menu"/></svg>
-                                    &nbsp;Filtres</label></label>
-                                <label class="filters-backdrop" for="filters-lapins"></label>
+                        <div class="animal-layout">
+                            <input class="filters-toggle" type="checkbox" id="filters-lapins">
+                            <label class="filters-burger" for="filters-lapins">
+                                <svg width="15px" height="13px" viewBox="-20 -20 40 40"><use href="#burger-menu"/></svg>
+                                &nbsp;Filtres
+                            </label>
+                            <label class="filters-backdrop" for="filters-lapins"></label>
 
-                                <aside class="filters-card">
-                                    <label class="filters-close" for="filters-lapins">
-                                        <svg width="15px" height="15px" viewBox="-20 -20 40 40"><use href="#burger-menu-close"/></svg>
-                                    </label>
-                                    <fieldset>
-                                        <legend>Filtres</legend>
-                                        <label class="filter-option"><input class="filter-1" type="checkbox" form="filters-form-lapins"> Filtre lapins 1</label>
-                                        <label class="filter-option"><input class="filter-2" type="checkbox" form="filters-form-lapins"> Filtre lapins 2</label>
-                                    </fieldset>
-                                    <button type="reset" class="reset-filters" form="filters-form-lapins">Reset</button>
-                                </aside>
+                            <aside class="filters-card">
+                                <label class="filters-close" for="filters-lapins">
+                                    <svg width="15px" height="15px" viewBox="-20 -20 40 40"><use href="#burger-menu-close"/></svg>
+                                </label>
+                                <fieldset>
+                                    <legend>Filtres</legend>
+                                    <label class="filter-option"><input class="filter-1" type="checkbox" form="filters-form-lapins"> Filtre lapins 1</label>
+                                    <label class="filter-option"><input class="filter-2" type="checkbox" form="filters-form-lapins"> Filtre lapins 2</label>
+                                </fieldset>
+                                <button type="reset" class="reset-filters" form="filters-form-lapins">Reset</button>
+                            </aside>
 
-                                <div class="featured-animals">
-                                    <article class="animal-card tag-1 tag-2">
-                                        <div class="animal-card-media">Image placeholder</div>
-                                        <div class="animal-card-info">
-                                            <h3>Lapin 1</h3>
-                                            <p>Refuge : Refuge placeholder</p>
-                                            <p class="animal-details">Details supplementaire placeholder</p>
-                                        </div>
-                                        <button type="button">Plus d'infos</button>
-                                    </article>
+                            <div class="featured-animals">
+                                <article class="animal-card tag-1 tag-2">
+                                    <div class="animal-card-media">Image placeholder</div>
+                                    <div class="animal-card-info">
+                                        <h3>Lapin 1</h3>
+                                        <p>Refuge : Refuge placeholder</p>
+                                        <p class="animal-details">Details supplementaire placeholder</p>
+                                    </div>
+                                    <button type="button">Plus d'infos</button>
+                                </article>
 
-                                    <article class="animal-card tag-1">
-                                        <div class="animal-card-media">Image placeholder</div>
-                                        <div class="animal-card-info">
-                                            <h3>Lapin 2</h3>
-                                            <p>Refuge : Refuge placeholder</p>
-                                            <p class="animal-details">Details supplementaire placeholder</p>
-                                        </div>
-                                        <button type="button">Plus d'infos</button>
-                                    </article>
+                                <article class="animal-card tag-1">
+                                    <div class="animal-card-media">Image placeholder</div>
+                                    <div class="animal-card-info">
+                                        <h3>Lapin 2</h3>
+                                        <p>Refuge : Refuge placeholder</p>
+                                        <p class="animal-details">Details supplementaire placeholder</p>
+                                    </div>
+                                    <button type="button">Plus d'infos</button>
+                                </article>
 
-                                    <article class="animal-card tag-2">
-                                        <div class="animal-card-media">Image placeholder</div>
-                                        <div class="animal-card-info">
-                                            <h3>Lapin 3</h3>
-                                            <p>Refuge : Refuge placeholder</p>
-                                            <p class="animal-details">Details supplementaire placeholder</p>
-                                        </div>
-                                        <button type="button">Plus d'infos</button>
-                                    </article>
+                                <article class="animal-card tag-2">
+                                    <div class="animal-card-media">Image placeholder</div>
+                                    <div class="animal-card-info">
+                                        <h3>Lapin 3</h3>
+                                        <p>Refuge : Refuge placeholder</p>
+                                        <p class="animal-details">Details supplementaire placeholder</p>
+                                    </div>
+                                    <button type="button">Plus d'infos</button>
+                                </article>
 
-                                    <article class="animal-card">
-                                        <div class="animal-card-media">Image placeholder</div>
-                                        <div class="animal-card-info">
-                                            <h3>Lapin 4</h3>
-                                            <p>Refuge : Refuge placeholder</p>
-                                            <p class="animal-details">Details supplementaire placeholder</p>
-                                        </div>
-                                        <button type="button">Plus d'infos</button>
-                                    </article>
+                                <article class="animal-card">
+                                    <div class="animal-card-media">Image placeholder</div>
+                                    <div class="animal-card-info">
+                                        <h3>Lapin 4</h3>
+                                        <p>Refuge : Refuge placeholder</p>
+                                        <p class="animal-details">Details supplementaire placeholder</p>
+                                    </div>
+                                    <button type="button">Plus d'infos</button>
+                                </article>
 
-                                    <article class="animal-card tag-1">
-                                        <div class="animal-card-media">Image placeholder</div>
-                                        <div class="animal-card-info">
-                                            <h3>Lapin 5</h3>
-                                            <p>Refuge : Refuge placeholder</p>
-                                            <p class="animal-details">Details supplementaire placeholder</p>
-                                        </div>
-                                        <button type="button">Plus d'infos</button>
-                                    </article>
-                                </div>
+                                <article class="animal-card tag-1">
+                                    <div class="animal-card-media">Image placeholder</div>
+                                    <div class="animal-card-info">
+                                        <h3>Lapin 5</h3>
+                                        <p>Refuge : Refuge placeholder</p>
+                                        <p class="animal-details">Details supplementaire placeholder</p>
+                                    </div>
+                                    <button type="button">Plus d'infos</button>
+                                </article>
                             </div>
-                        </section>
-                    </form>
-                    
-                    <form name="form-oiseaux">
-                        <section class="animal-section" data-category="oiseaux">
+                        </div>
+                    </section>
+                
+                    <section class="animal-section" data-category="oiseaux">
 
-                            <h2>Oiseaux</h2>
+                        <h2>Oiseaux</h2>
 
-                            <div class="animal-layout">
-                                <input class="filters-toggle" type="checkbox" id="filters-oiseaux">
-                                <label class="filters-burger" for="filters-oiseaux">
-                                    <svg width="15px" height="13px" viewBox="-20 -20 40 40"><use href="#burger-menu"/></svg>
-                                    &nbsp;Filtres</label></label>
-                                <label class="filters-backdrop" for="filters-oiseaux"></label>
+                        <div class="animal-layout">
+                            <input class="filters-toggle" type="checkbox" id="filters-oiseaux">
+                            <label class="filters-burger" for="filters-oiseaux">
+                                <svg width="15px" height="13px" viewBox="-20 -20 40 40"><use href="#burger-menu"/></svg>
+                                &nbsp;Filtres
+                            </label>
+                            <label class="filters-backdrop" for="filters-oiseaux"></label>
 
-                                <aside class="filters-card">
-                                    <label class="filters-close" for="filters-oiseaux">
-                                        <svg width="15px" height="15px" viewBox="-20 -20 40 40"><use href="#burger-menu-close"/></svg>
-                                    </label>
-                                    <fieldset>
-                                        <legend>Filtres</legend>
-                                        <label class="filter-option"><input class="filter-1" type="checkbox" form="filters-form-oiseaux"> Filtre oiseaux 1</label>
-                                        <label class="filter-option"><input class="filter-2" type="checkbox" form="filters-form-oiseaux"> Filtre oiseaux 2</label>
-                                    </fieldset>
-                                    <button type="reset" class="reset-filters" form="filters-form-oiseaux">Reset</button>
-                                </aside>
+                            <aside class="filters-card">
+                                <label class="filters-close" for="filters-oiseaux">
+                                    <svg width="15px" height="15px" viewBox="-20 -20 40 40"><use href="#burger-menu-close"/></svg>
+                                </label>
+                                <fieldset>
+                                    <legend>Filtres</legend>
+                                    <label class="filter-option"><input class="filter-1" type="checkbox" form="filters-form-oiseaux"> Filtre oiseaux 1</label>
+                                    <label class="filter-option"><input class="filter-2" type="checkbox" form="filters-form-oiseaux"> Filtre oiseaux 2</label>
+                                </fieldset>
+                                <button type="reset" class="reset-filters" form="filters-form-oiseaux">Reset</button>
+                            </aside>
 
-                                <div class="featured-animals">
-                                    <article class="animal-card tag-1 tag-2">
-                                        <div class="animal-card-media">Image placeholder</div>
-                                        <div class="animal-card-info">
-                                            <h3>Oiseau 1</h3>
-                                            <p>Refuge : Refuge placeholder</p>
-                                            <p class="animal-details">Details supplementaire placeholder</p>
-                                        </div>
-                                        <button type="button">Plus d'infos</button>
-                                    </article>
+                            <div class="featured-animals">
+                                <article class="animal-card tag-1 tag-2">
+                                    <div class="animal-card-media">Image placeholder</div>
+                                    <div class="animal-card-info">
+                                        <h3>Oiseau 1</h3>
+                                        <p>Refuge : Refuge placeholder</p>
+                                        <p class="animal-details">Details supplementaire placeholder</p>
+                                    </div>
+                                    <button type="button">Plus d'infos</button>
+                                </article>
 
-                                    <article class="animal-card tag-1">
-                                        <div class="animal-card-media">Image placeholder</div>
-                                        <div class="animal-card-info">
-                                            <h3>Oiseau 2</h3>
-                                            <p>Refuge : Refuge placeholder</p>
-                                            <p class="animal-details">Details supplementaire placeholder</p>
-                                        </div>
-                                        <button type="button">Plus d'infos</button>
-                                    </article>
+                                <article class="animal-card tag-1">
+                                    <div class="animal-card-media">Image placeholder</div>
+                                    <div class="animal-card-info">
+                                        <h3>Oiseau 2</h3>
+                                        <p>Refuge : Refuge placeholder</p>
+                                        <p class="animal-details">Details supplementaire placeholder</p>
+                                    </div>
+                                    <button type="button">Plus d'infos</button>
+                                </article>
 
-                                    <article class="animal-card tag-2">
-                                        <div class="animal-card-media">Image placeholder</div>
-                                        <div class="animal-card-info">
-                                            <h3>Oiseau 3</h3>
-                                            <p>Refuge : Refuge placeholder</p>
-                                            <p class="animal-details">Details supplementaire placeholder</p>
-                                        </div>
-                                        <button type="button">Plus d'infos</button>
-                                    </article>
+                                <article class="animal-card tag-2">
+                                    <div class="animal-card-media">Image placeholder</div>
+                                    <div class="animal-card-info">
+                                        <h3>Oiseau 3</h3>
+                                        <p>Refuge : Refuge placeholder</p>
+                                        <p class="animal-details">Details supplementaire placeholder</p>
+                                    </div>
+                                    <button type="button">Plus d'infos</button>
+                                </article>
 
-                                    <article class="animal-card">
-                                        <div class="animal-card-media">Image placeholder</div>
-                                        <div class="animal-card-info">
-                                            <h3>Oiseau 4</h3>
-                                            <p>Refuge : Refuge placeholder</p>
-                                            <p class="animal-details">Details supplementaire placeholder</p>
-                                        </div>
-                                        <button type="button">Plus d'infos</button>
-                                    </article>
+                                <article class="animal-card">
+                                    <div class="animal-card-media">Image placeholder</div>
+                                    <div class="animal-card-info">
+                                        <h3>Oiseau 4</h3>
+                                        <p>Refuge : Refuge placeholder</p>
+                                        <p class="animal-details">Details supplementaire placeholder</p>
+                                    </div>
+                                    <button type="button">Plus d'infos</button>
+                                </article>
 
-                                    <article class="animal-card tag-1">
-                                        <div class="animal-card-media">Image placeholder</div>
-                                        <div class="animal-card-info">
-                                            <h3>Oiseau 5</h3>
-                                            <p>Refuge : Refuge placeholder</p>
-                                            <p class="animal-details">Details supplementaire placeholder</p>
-                                        </div>
-                                        <button type="button">Plus d'infos</button>
-                                    </article>
-                                </div>
+                                <article class="animal-card tag-1">
+                                    <div class="animal-card-media">Image placeholder</div>
+                                    <div class="animal-card-info">
+                                        <h3>Oiseau 5</h3>
+                                        <p>Refuge : Refuge placeholder</p>
+                                        <p class="animal-details">Details supplementaire placeholder</p>
+                                    </div>
+                                    <button type="button">Plus d'infos</button>
+                                </article>
                             </div>
-                        </section>
-                    </form>
+                        </div>
+                    </section>
 
-                    <form name="form-lezards">
-                        <section class="animal-section" data-category="lezards">
+                    <section class="animal-section" data-category="lezards">
 
-                            <h2>Lézards</h2>
+                        <h2>Lézards</h2>
 
-                            <div class="animal-layout">
-                                <input class="filters-toggle" type="checkbox" id="filters-lezards">
-                                <label class="filters-burger" for="filters-lezards">
-                                    <svg width="15px" height="13px" viewBox="-20 -20 40 40"><use href="#burger-menu"/></svg>
-                                    &nbsp;Filtres</label></label>
-                                <label class="filters-backdrop" for="filters-lezards"></label>
+                        <div class="animal-layout">
+                            <input class="filters-toggle" type="checkbox" id="filters-lezards">
+                            <label class="filters-burger" for="filters-lezards">
+                                <svg width="15px" height="13px" viewBox="-20 -20 40 40"><use href="#burger-menu"/></svg>
+                                &nbsp;Filtres
+                            </label>
+                            <label class="filters-backdrop" for="filters-lezards"></label>
 
-                                <aside class="filters-card">
-                                    <label class="filters-close" for="filters-lezards">
-                                        <svg width="15px" height="15px" viewBox="-20 -20 40 40"><use href="#burger-menu-close"/></svg>
-                                    </label>
-                                    <fieldset>
-                                        <legend>Filtres</legend>
-                                        <label class="filter-option"><input class="filter-1" type="checkbox" form="filters-form-lezards"> Filtre lézards 1</label>
-                                        <label class="filter-option"><input class="filter-2" type="checkbox" form="filters-form-lezards"> Filtre lézards 2</label>
-                                    </fieldset>
-                                    <button type="reset" class="reset-filters" form="filters-form-lezards">Reset</button>
-                                </aside>
+                            <aside class="filters-card">
+                                <label class="filters-close" for="filters-lezards">
+                                    <svg width="15px" height="15px" viewBox="-20 -20 40 40"><use href="#burger-menu-close"/></svg>
+                                </label>
+                                <fieldset>
+                                    <legend>Filtres</legend>
+                                    <label class="filter-option"><input class="filter-1" type="checkbox" form="filters-form-lezards"> Filtre lézards 1</label>
+                                    <label class="filter-option"><input class="filter-2" type="checkbox" form="filters-form-lezards"> Filtre lézards 2</label>
+                                </fieldset>
+                                <button type="reset" class="reset-filters" form="filters-form-lezards">Reset</button>
+                            </aside>
 
-                                <div class="featured-animals">
-                                    <article class="animal-card tag-1 tag-2">
-                                        <div class="animal-card-media">Image placeholder</div>
-                                        <div class="animal-card-info">
-                                            <h3>Lézard 1</h3>
-                                            <p>Refuge : Refuge placeholder</p>
-                                            <p class="animal-details">Details supplementaire placeholder</p>
-                                        </div>
-                                        <button type="button">Plus d'infos</button>
-                                    </article>
+                            <div class="featured-animals">
+                                <article class="animal-card tag-1 tag-2">
+                                    <div class="animal-card-media">Image placeholder</div>
+                                    <div class="animal-card-info">
+                                        <h3>Lézard 1</h3>
+                                        <p>Refuge : Refuge placeholder</p>
+                                        <p class="animal-details">Details supplementaire placeholder</p>
+                                    </div>
+                                    <button type="button">Plus d'infos</button>
+                                </article>
 
-                                    <article class="animal-card tag-1">
-                                        <div class="animal-card-media">Image placeholder</div>
-                                        <div class="animal-card-info">
-                                            <h3>Lézard 2</h3>
-                                            <p>Refuge : Refuge placeholder</p>
-                                            <p class="animal-details">Details supplementaire placeholder</p>
-                                        </div>
-                                        <button type="button">Plus d'infos</button>
-                                    </article>
+                                <article class="animal-card tag-1">
+                                    <div class="animal-card-media">Image placeholder</div>
+                                    <div class="animal-card-info">
+                                        <h3>Lézard 2</h3>
+                                        <p>Refuge : Refuge placeholder</p>
+                                        <p class="animal-details">Details supplementaire placeholder</p>
+                                    </div>
+                                    <button type="button">Plus d'infos</button>
+                                </article>
 
-                                    <article class="animal-card tag-2">
-                                        <div class="animal-card-media">Image placeholder</div>
-                                        <div class="animal-card-info">
-                                            <h3>Lézard 3</h3>
-                                            <p>Refuge : Refuge placeholder</p>
-                                            <p class="animal-details">Details supplementaire placeholder</p>
-                                        </div>
-                                        <button type="button">Plus d'infos</button>
-                                    </article>
+                                <article class="animal-card tag-2">
+                                    <div class="animal-card-media">Image placeholder</div>
+                                    <div class="animal-card-info">
+                                        <h3>Lézard 3</h3>
+                                        <p>Refuge : Refuge placeholder</p>
+                                        <p class="animal-details">Details supplementaire placeholder</p>
+                                    </div>
+                                    <button type="button">Plus d'infos</button>
+                                </article>
 
-                                    <article class="animal-card">
-                                        <div class="animal-card-media">Image placeholder</div>
-                                        <div class="animal-card-info">
-                                            <h3>Lézard 4</h3>
-                                            <p>Refuge : Refuge placeholder</p>
-                                            <p class="animal-details">Details supplementaire placeholder</p>
-                                        </div>
-                                        <button type="button">Plus d'infos</button>
-                                    </article>
+                                <article class="animal-card">
+                                    <div class="animal-card-media">Image placeholder</div>
+                                    <div class="animal-card-info">
+                                        <h3>Lézard 4</h3>
+                                        <p>Refuge : Refuge placeholder</p>
+                                        <p class="animal-details">Details supplementaire placeholder</p>
+                                    </div>
+                                    <button type="button">Plus d'infos</button>
+                                </article>
 
-                                    <article class="animal-card tag-1">
-                                        <div class="animal-card-media">Image placeholder</div>
-                                        <div class="animal-card-info">
-                                            <h3>Lézard 5</h3>
-                                            <p>Refuge : Refuge placeholder</p>
-                                            <p class="animal-details">Details supplementaire placeholder</p>
-                                        </div>
-                                        <button type="button">Plus d'infos</button>
-                                    </article>
-                                </div>
+                                <article class="animal-card tag-1">
+                                    <div class="animal-card-media">Image placeholder</div>
+                                    <div class="animal-card-info">
+                                        <h3>Lézard 5</h3>
+                                        <p>Refuge : Refuge placeholder</p>
+                                        <p class="animal-details">Details supplementaire placeholder</p>
+                                    </div>
+                                    <button type="button">Plus d'infos</button>
+                                </article>
                             </div>
-                        </section>
-                    </form>
+                        </div>
+                    </section>
 
-                    <form name="form-canards">
-                        <section class="animal-section" data-category="canards">
+                    <section class="animal-section" data-category="canards">
 
-                            <h2>Canards</h2>
+                        <h2>Canards</h2>
 
-                            <div class="animal-layout">
-                                <input class="filters-toggle" type="checkbox" id="filters-canards">
-                                <label class="filters-burger" for="filters-canards">
-                                    <svg width="15px" height="13px" viewBox="-20 -20 40 40"><use href="#burger-menu"/></svg>
-                                    &nbsp;Filtres</label></label>
-                                <label class="filters-backdrop" for="filters-canards"></label>
+                        <div class="animal-layout">
+                            <input class="filters-toggle" type="checkbox" id="filters-canards">
+                            <label class="filters-burger" for="filters-canards">
+                                <svg width="15px" height="13px" viewBox="-20 -20 40 40"><use href="#burger-menu"/></svg>
+                                &nbsp;Filtres
+                            </label>
+                            <label class="filters-backdrop" for="filters-canards"></label>
 
-                                <aside class="filters-card">
-                                    <label class="filters-close" for="filters-canards">
-                                        <svg width="15px" height="15px" viewBox="-20 -20 40 40"><use href="#burger-menu-close"/></svg>
-                                    </label>
-                                    <fieldset>
-                                        <legend>Filtres</legend>
-                                        <label class="filter-option"><input class="filter-1" type="checkbox" form="filters-form-canards"> Filtre canards 1</label>
-                                        <label class="filter-option"><input class="filter-2" type="checkbox" form="filters-form-canards"> Filtre canards 2</label>
-                                    </fieldset>
-                                    <button type="reset" class="reset-filters" form="filters-form-canards">Reset</button>
-                                </aside>
+                            <aside class="filters-card">
+                                <label class="filters-close" for="filters-canards">
+                                    <svg width="15px" height="15px" viewBox="-20 -20 40 40"><use href="#burger-menu-close"/></svg>
+                                </label>
+                                <fieldset>
+                                    <legend>Filtres</legend>
+                                    <label class="filter-option"><input class="filter-1" type="checkbox" form="filters-form-canards"> Filtre canards 1</label>
+                                    <label class="filter-option"><input class="filter-2" type="checkbox" form="filters-form-canards"> Filtre canards 2</label>
+                                </fieldset>
+                                <button type="reset" class="reset-filters" form="filters-form-canards">Reset</button>
+                            </aside>
 
-                                <div class="featured-animals">
-                                    <article class="animal-card tag-1 tag-2">
-                                        <div class="animal-card-media">Image placeholder</div>
-                                        <div class="animal-card-info">
-                                            <h3>Canards 1</h3>
-                                            <p>Refuge : Refuge placeholder</p>
-                                            <p class="animal-details">Details supplementaire placeholder</p>
-                                        </div>
-                                        <button type="button">Plus d'infos</button>
-                                    </article>
+                            <div class="featured-animals">
+                                <article class="animal-card tag-1 tag-2">
+                                    <div class="animal-card-media">Image placeholder</div>
+                                    <div class="animal-card-info">
+                                        <h3>Canards 1</h3>
+                                        <p>Refuge : Refuge placeholder</p>
+                                        <p class="animal-details">Details supplementaire placeholder</p>
+                                    </div>
+                                    <button type="button">Plus d'infos</button>
+                                </article>
 
-                                    <article class="animal-card tag-1">
-                                        <div class="animal-card-media">Image placeholder</div>
-                                        <div class="animal-card-info">
-                                            <h3>Canards 2</h3>
-                                            <p>Refuge : Refuge placeholder</p>
-                                            <p class="animal-details">Details supplementaire placeholder</p>
-                                        </div>
-                                        <button type="button">Plus d'infos</button>
-                                    </article>
+                                <article class="animal-card tag-1">
+                                    <div class="animal-card-media">Image placeholder</div>
+                                    <div class="animal-card-info">
+                                        <h3>Canards 2</h3>
+                                        <p>Refuge : Refuge placeholder</p>
+                                        <p class="animal-details">Details supplementaire placeholder</p>
+                                    </div>
+                                    <button type="button">Plus d'infos</button>
+                                </article>
 
-                                    <article class="animal-card tag-2">
-                                        <div class="animal-card-media">Image placeholder</div>
-                                        <div class="animal-card-info">
-                                            <h3>Canards 3</h3>
-                                            <p>Refuge : Refuge placeholder</p>
-                                            <p class="animal-details">Details supplementaire placeholder</p>
-                                        </div>
-                                        <button type="button">Plus d'infos</button>
-                                    </article>
+                                <article class="animal-card tag-2">
+                                    <div class="animal-card-media">Image placeholder</div>
+                                    <div class="animal-card-info">
+                                        <h3>Canards 3</h3>
+                                        <p>Refuge : Refuge placeholder</p>
+                                        <p class="animal-details">Details supplementaire placeholder</p>
+                                    </div>
+                                    <button type="button">Plus d'infos</button>
+                                </article>
 
-                                    <article class="animal-card">
-                                        <div class="animal-card-media">Image placeholder</div>
-                                        <div class="animal-card-info">
-                                            <h3>Canards 4</h3>
-                                            <p>Refuge : Refuge placeholder</p>
-                                            <p class="animal-details">Details supplementaire placeholder</p>
-                                        </div>
-                                        <button type="button">Plus d'infos</button>
-                                    </article>
+                                <article class="animal-card">
+                                    <div class="animal-card-media">Image placeholder</div>
+                                    <div class="animal-card-info">
+                                        <h3>Canards 4</h3>
+                                        <p>Refuge : Refuge placeholder</p>
+                                        <p class="animal-details">Details supplementaire placeholder</p>
+                                    </div>
+                                    <button type="button">Plus d'infos</button>
+                                </article>
 
-                                    <article class="animal-card tag-1">
-                                        <div class="animal-card-media">Image placeholder</div>
-                                        <div class="animal-card-info">
-                                            <h3>Canards 5</h3>
-                                            <p>Refuge : Refuge placeholder</p>
-                                            <p class="animal-details">Details supplementaire placeholder</p>
-                                        </div>
-                                        <button type="button">Plus d'infos</button>
-                                    </article>
-                                </div>
+                                <article class="animal-card tag-1">
+                                    <div class="animal-card-media">Image placeholder</div>
+                                    <div class="animal-card-info">
+                                        <h3>Canards 5</h3>
+                                        <p>Refuge : Refuge placeholder</p>
+                                        <p class="animal-details">Details supplementaire placeholder</p>
+                                    </div>
+                                    <button type="button">Plus d'infos</button>
+                                </article>
                             </div>
-                        </section>
-                    </form>
+                        </div>
+                    </section>
 
-                    <form name="form-cheval">
-                        <section class="animal-section" data-category="cheval">
+                    <section class="animal-section" data-category="cheval">
 
-                            <h2>Cheval</h2>
+                        <h2>Cheval</h2>
 
-                            <div class="animal-layout">
-                                <input class="filters-toggle" type="checkbox" id="filters-cheval">
-                                <label class="filters-burger" for="filters-cheval">
-                                    <svg width="15px" height="13px" viewBox="-20 -20 40 40"><use href="#burger-menu"/></svg>
-                                    &nbsp;Filtres</label></label>
-                                <label class="filters-backdrop" for="filters-cheval"></label>
+                        <div class="animal-layout">
+                            <input class="filters-toggle" type="checkbox" id="filters-cheval">
+                            <label class="filters-burger" for="filters-cheval">
+                                <svg width="15px" height="13px" viewBox="-20 -20 40 40"><use href="#burger-menu"/></svg>
+                                &nbsp;Filtres
+                            </label>
+                            <label class="filters-backdrop" for="filters-cheval"></label>
 
-                                <aside class="filters-card">
-                                    <label class="filters-close" for="filters-cheval">
-                                        <svg width="15px" height="15px" viewBox="-20 -20 40 40"><use href="#burger-menu-close"/></svg>
-                                    </label>
-                                    <fieldset>
-                                        <legend>Filtres</legend>
-                                        <label class="filter-option"><input class="filter-1" type="checkbox" form="filters-form-cheval"> Filtre cheval 1</label>
-                                        <label class="filter-option"><input class="filter-2" type="checkbox" form="filters-form-cheval"> Filtre cheval 2</label>
-                                    </fieldset>
-                                    <button type="reset" class="reset-filters" form="filters-form-cheval">Reset</button>
-                                </aside>
+                            <aside class="filters-card">
+                                <label class="filters-close" for="filters-cheval">
+                                    <svg width="15px" height="15px" viewBox="-20 -20 40 40"><use href="#burger-menu-close"/></svg>
+                                </label>
+                                <fieldset>
+                                    <legend>Filtres</legend>
+                                    <label class="filter-option"><input class="filter-1" type="checkbox" form="filters-form-cheval"> Filtre cheval 1</label>
+                                    <label class="filter-option"><input class="filter-2" type="checkbox" form="filters-form-cheval"> Filtre cheval 2</label>
+                                </fieldset>
+                                <button type="reset" class="reset-filters" form="filters-form-cheval">Reset</button>
+                            </aside>
 
-                                <div class="featured-animals">
-                                    <article class="animal-card tag-1 tag-2">
-                                        <div class="animal-card-media">Image placeholder</div>
-                                        <div class="animal-card-info">
-                                            <h3>Cheval 1</h3>
-                                            <p>Refuge : Refuge placeholder</p>
-                                            <p class="animal-details">Details supplementaire placeholder</p>
-                                        </div>
-                                        <button type="button">Plus d'infos</button>
-                                    </article>
+                            <div class="featured-animals">
+                                <article class="animal-card tag-1 tag-2">
+                                    <div class="animal-card-media">Image placeholder</div>
+                                    <div class="animal-card-info">
+                                        <h3>Cheval 1</h3>
+                                        <p>Refuge : Refuge placeholder</p>
+                                        <p class="animal-details">Details supplementaire placeholder</p>
+                                    </div>
+                                    <button type="button">Plus d'infos</button>
+                                </article>
 
-                                    <article class="animal-card tag-1">
-                                        <div class="animal-card-media">Image placeholder</div>
-                                        <div class="animal-card-info">
-                                            <h3>Cheval 2</h3>
-                                            <p>Refuge : Refuge placeholder</p>
-                                            <p class="animal-details">Details supplementaire placeholder</p>
-                                        </div>
-                                        <button type="button">Plus d'infos</button>
-                                    </article>
+                                <article class="animal-card tag-1">
+                                    <div class="animal-card-media">Image placeholder</div>
+                                    <div class="animal-card-info">
+                                        <h3>Cheval 2</h3>
+                                        <p>Refuge : Refuge placeholder</p>
+                                        <p class="animal-details">Details supplementaire placeholder</p>
+                                    </div>
+                                    <button type="button">Plus d'infos</button>
+                                </article>
 
-                                    <article class="animal-card tag-2">
-                                        <div class="animal-card-media">Image placeholder</div>
-                                        <div class="animal-card-info">
-                                            <h3>Cheval 3</h3>
-                                            <p>Refuge : Refuge placeholder</p>
-                                            <p class="animal-details">Details supplementaire placeholder</p>
-                                        </div>
-                                        <button type="button">Plus d'infos</button>
-                                    </article>
+                                <article class="animal-card tag-2">
+                                    <div class="animal-card-media">Image placeholder</div>
+                                    <div class="animal-card-info">
+                                        <h3>Cheval 3</h3>
+                                        <p>Refuge : Refuge placeholder</p>
+                                        <p class="animal-details">Details supplementaire placeholder</p>
+                                    </div>
+                                    <button type="button">Plus d'infos</button>
+                                </article>
 
-                                    <article class="animal-card">
-                                        <div class="animal-card-media">Image placeholder</div>
-                                        <div class="animal-card-info">
-                                            <h3>Cheval 4</h3>
-                                            <p>Refuge : Refuge placeholder</p>
-                                            <p class="animal-details">Details supplementaire placeholder</p>
-                                        </div>
-                                        <button type="button">Plus d'infos</button>
-                                    </article>
+                                <article class="animal-card">
+                                    <div class="animal-card-media">Image placeholder</div>
+                                    <div class="animal-card-info">
+                                        <h3>Cheval 4</h3>
+                                        <p>Refuge : Refuge placeholder</p>
+                                        <p class="animal-details">Details supplementaire placeholder</p>
+                                    </div>
+                                    <button type="button">Plus d'infos</button>
+                                </article>
 
-                                    <article class="animal-card tag-1">
-                                        <div class="animal-card-media">Image placeholder</div>
-                                        <div class="animal-card-info">
-                                            <h3>Cheval 5</h3>
-                                            <p>Refuge : Refuge placeholder</p>
-                                            <p class="animal-details">Details supplementaire placeholder</p>
-                                        </div>
-                                        <button type="button">Plus d'infos</button>
-                                    </article>
-                                </div>
+                                <article class="animal-card tag-1">
+                                    <div class="animal-card-media">Image placeholder</div>
+                                    <div class="animal-card-info">
+                                        <h3>Cheval 5</h3>
+                                        <p>Refuge : Refuge placeholder</p>
+                                        <p class="animal-details">Details supplementaire placeholder</p>
+                                    </div>
+                                    <button type="button">Plus d'infos</button>
+                                </article>
                             </div>
-                        </section>
-                    </form>
+                        </div>
+                    </section>
 
-                    <form name="form-chevres">
-                        <section class="animal-section" data-category="chevres">
+                    <section class="animal-section" data-category="chevres">
 
-                            <h2>Chèvres</h2>
+                        <h2>Chèvres</h2>
 
-                            <div class="animal-layout">
-                                <input class="filters-toggle" type="checkbox" id="filters-chevres">
-                                <label class="filters-burger" for="filters-chevres">
-                                    <svg width="15px" height="13px" viewBox="-20 -20 40 40"><use href="#burger-menu"/></svg>
-                                    &nbsp;Filtres</label></label>
-                                <label class="filters-backdrop" for="filters-chevres"></label>
+                        <div class="animal-layout">
+                            <input class="filters-toggle" type="checkbox" id="filters-chevres">
+                            <label class="filters-burger" for="filters-chevres">
+                                <svg width="15px" height="13px" viewBox="-20 -20 40 40"><use href="#burger-menu"/></svg>
+                                &nbsp;Filtres
+                            </label>
+                            <label class="filters-backdrop" for="filters-chevres"></label>
 
-                                <aside class="filters-card">
-                                    <label class="filters-close" for="filters-chevres">
-                                        <svg width="15px" height="15px" viewBox="-20 -20 40 40"><use href="#burger-menu-close"/></svg>
-                                    </label>
-                                    <fieldset>
-                                        <legend>Filtres</legend>
-                                        <label class="filter-option"><input class="filter-1" type="checkbox" form="filters-form-chevres"> Filtre chèvres 1</label>
-                                        <label class="filter-option"><input class="filter-2" type="checkbox" form="filters-form-chevres"> Filtre chèvres 2</label>
-                                    </fieldset>
-                                    <button type="reset" class="reset-filters" form="filters-form-chevres">Reset</button>
-                                </aside>
+                            <aside class="filters-card">
+                                <label class="filters-close" for="filters-chevres">
+                                    <svg width="15px" height="15px" viewBox="-20 -20 40 40"><use href="#burger-menu-close"/></svg>
+                                </label>
+                                <fieldset>
+                                    <legend>Filtres</legend>
+                                    <label class="filter-option"><input class="filter-1" type="checkbox" form="filters-form-chevres"> Filtre chèvres 1</label>
+                                    <label class="filter-option"><input class="filter-2" type="checkbox" form="filters-form-chevres"> Filtre chèvres 2</label>
+                                </fieldset>
+                                <button type="reset" class="reset-filters" form="filters-form-chevres">Reset</button>
+                            </aside>
 
-                                <div class="featured-animals">
-                                    <article class="animal-card tag-1 tag-2">
-                                        <div class="animal-card-media">Image placeholder</div>
-                                        <div class="animal-card-info">
-                                            <h3>Chèvres 1</h3>
-                                            <p>Refuge : Refuge placeholder</p>
-                                            <p class="animal-details">Details supplementaire placeholder</p>
-                                        </div>
-                                        <button type="button">Plus d'infos</button>
-                                    </article>
+                            <div class="featured-animals">
+                                <article class="animal-card tag-1 tag-2">
+                                    <div class="animal-card-media">Image placeholder</div>
+                                    <div class="animal-card-info">
+                                        <h3>Chèvres 1</h3>
+                                        <p>Refuge : Refuge placeholder</p>
+                                        <p class="animal-details">Details supplementaire placeholder</p>
+                                    </div>
+                                    <button type="button">Plus d'infos</button>
+                                </article>
 
-                                    <article class="animal-card tag-1">
-                                        <div class="animal-card-media">Image placeholder</div>
-                                        <div class="animal-card-info">
-                                            <h3>Chèvres 2</h3>
-                                            <p>Refuge : Refuge placeholder</p>
-                                            <p class="animal-details">Details supplementaire placeholder</p>
-                                        </div>
-                                        <button type="button">Plus d'infos</button>
-                                    </article>
+                                <article class="animal-card tag-1">
+                                    <div class="animal-card-media">Image placeholder</div>
+                                    <div class="animal-card-info">
+                                        <h3>Chèvres 2</h3>
+                                        <p>Refuge : Refuge placeholder</p>
+                                        <p class="animal-details">Details supplementaire placeholder</p>
+                                    </div>
+                                    <button type="button">Plus d'infos</button>
+                                </article>
 
-                                    <article class="animal-card tag-2">
-                                        <div class="animal-card-media">Image placeholder</div>
-                                        <div class="animal-card-info">
-                                            <h3>Chèvres 3</h3>
-                                            <p>Refuge : Refuge placeholder</p>
-                                            <p class="animal-details">Details supplementaire placeholder</p>
-                                        </div>
-                                        <button type="button">Plus d'infos</button>
-                                    </article>
+                                <article class="animal-card tag-2">
+                                    <div class="animal-card-media">Image placeholder</div>
+                                    <div class="animal-card-info">
+                                        <h3>Chèvres 3</h3>
+                                        <p>Refuge : Refuge placeholder</p>
+                                        <p class="animal-details">Details supplementaire placeholder</p>
+                                    </div>
+                                    <button type="button">Plus d'infos</button>
+                                </article>
 
-                                    <article class="animal-card">
-                                        <div class="animal-card-media">Image placeholder</div>
-                                        <div class="animal-card-info">
-                                            <h3>Chèvres 4</h3>
-                                            <p>Refuge : Refuge placeholder</p>
-                                            <p class="animal-details">Details supplementaire placeholder</p>
-                                        </div>
-                                        <button type="button">Plus d'infos</button>
-                                    </article>
+                                <article class="animal-card">
+                                    <div class="animal-card-media">Image placeholder</div>
+                                    <div class="animal-card-info">
+                                        <h3>Chèvres 4</h3>
+                                        <p>Refuge : Refuge placeholder</p>
+                                        <p class="animal-details">Details supplementaire placeholder</p>
+                                    </div>
+                                    <button type="button">Plus d'infos</button>
+                                </article>
 
-                                    <article class="animal-card tag-1">
-                                        <div class="animal-card-media">Image placeholder</div>
-                                        <div class="animal-card-info">
-                                            <h3>Chèvres 5</h3>
-                                            <p>Refuge : Refuge placeholder</p>
-                                            <p class="animal-details">Details supplementaire placeholder</p>
-                                        </div>
-                                        <button type="button">Plus d'infos</button>
-                                    </article>
-
-                                </div>
+                                <article class="animal-card tag-1">
+                                    <div class="animal-card-media">Image placeholder</div>
+                                    <div class="animal-card-info">
+                                        <h3>Chèvres 5</h3>
+                                        <p>Refuge : Refuge placeholder</p>
+                                        <p class="animal-details">Details supplementaire placeholder</p>
+                                    </div>
+                                    <button type="button">Plus d'infos</button>
+                                </article>
 
                             </div>
 
-                        </section>
-                    </form>
+                        </div>
 
+                    </section>
+
+                    </form>
                 </div>
 
-                <!-- Hidden filter forms - these allow filter checkboxes to have their own form scope -->
-                <form id="filters-form-chiens" style="display: none;"></form>
-                <form id="filters-form-chats" style="display: none;"></form>
-                <form id="filters-form-lapins" style="display: none;"></form>
-                <form id="filters-form-oiseaux" style="display: none;"></form>
-                <form id="filters-form-lezards" style="display: none;"></form>
-                <form id="filters-form-canards" style="display: none;"></form>
-                <form id="filters-form-cheval" style="display: none;"></form>
-                <form id="filters-form-chevres" style="display: none;"></form>
+                <form id="filters-form-chiens"></form>
+                <form id="filters-form-chats"></form>
+                <form id="filters-form-lapins"></form>
+                <form id="filters-form-oiseaux"></form>
+                <form id="filters-form-lezards"></form>
+                <form id="filters-form-canards"></form>
+                <form id="filters-form-cheval"></form>
+                <form id="filters-form-chevres"></form>
 
             </form>
             
