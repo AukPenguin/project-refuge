@@ -1,0 +1,395 @@
+HELP ANIMALS
+https://www.helpanimals.be/
+
+COORDONNÉES
+
+REFUGE ANDERLECHT
+Téléphone : 02 523 44 16
+Email : info@helpanimals.be
+
+ADRESSE
+Rue Bollinckx, 203
+1070, Anderlecht
+
+HORAIRES
+Lundi à vendredi : 13 h à 17 h
+Samedi : 11 h à 17 h
+(Hors jours fériés)
+
+------------------------------------------------------------
+
+REFUGE BRAINE-LE-CHÂTEAU
+Téléphone : +32 2 204 49 50
+Email : blc@helpanimals.be
+
+ADRESSE
+Rue du Bois d'Apechau, 10
+1440, Braine-le-Château
+
+HORAIRES
+Lundi à samedi : 13 h à 17 h
+(Hors dimanche et jours fériés)
+
+------------------------------------------------------------
+
+REFUGE WATERLOO
+Téléphone : +32 2 204 49 50
+Email : blc@helpanimals.be
+
+ADRESSE
+Rue du Coq, 40
+1410, Waterloo
+
+HORAIRES
+Lundi à jeudi : 13 h à 17 h
+
+============================================================
+
+ÂNES À ADOPTER
+
+Anatole
+Refuge : Waterloo
+Race : Croix de Saint-André
+Sexe : Mâle
+Âge : 18 ans
+Lien : https://helpanimals.be/adopter-un-animal/animaux-a-adopter/~21899.htm?lng=fr
+
+Grisou
+Refuge : Waterloo
+Race : Croix de Saint-André
+Sexe : Femelle
+Âge : 25 ans
+Lien : https://helpanimals.be/adopter-un-animal/animaux-a-adopter/~27871.htm?lng=fr
+
+============================================================
+
+CANARDS À ADOPTER
+
+Manua
+Refuge : Braine-le-Château
+Race : Barbarie
+Sexe : Femelle
+Âge : Inconnu
+Lien : https://helpanimals.be/adopter-un-animal/animaux-a-adopter/~28599.htm?lng=fr
+
+Suri
+Refuge : Braine-le-Château
+Race : Émeraude
+Sexe : Mâle
+Âge : Inconnu
+Lien : https://helpanimals.be/adopter-un-animal/animaux-a-adopter/~28785.htm?lng=fr
+
+Zelie
+Refuge : Braine-le-Château
+Race : Barbarie
+Sexe : Femelle
+Âge : Inconnu
+Lien : https://helpanimals.be/adopter-un-animal/animaux-a-adopter/~28602.htm?lng=fr
+
+============================================================
+
+CHATS À ADOPTER
+
+Grosminet
+Refuge : Anderlecht
+Race : Européen
+Sexe : Mâle
+Âge : 7 ans
+Lien : https://helpanimals.be/adopter-un-animal/animaux-a-adopter/~29672.htm?lng=fr
+
+Kai
+Refuge : Anderlecht
+Race : Européen
+Sexe : Mâle
+Âge : 7 ans
+Lien : https://helpanimals.be/adopter-un-animal/animaux-a-adopter/~20033.htm?lng=fr
+
+Mima
+Refuge : Braine-le-Château
+Race : Européen
+Sexe : Femelle
+Âge : 4 ans
+Lien : https://helpanimals.be/adopter-un-animal/animaux-a-adopter/~29107.htm?lng=fr
+
+============================================================
+
+CHEVAUX À ADOPTER
+
+Divine
+Refuge : Braine-le-Château
+Race : Espagnol
+Sexe : Femelle
+Âge : 13 ans
+Lien : https://helpanimals.be/adopter-un-animal/animaux-a-adopter/~28994.htm?lng=fr
+
+Goliath
+Refuge : Braine-le-Château
+Race : Cheval de Trait
+Sexe : Mâle
+Âge : 19 ans
+Lien : https://helpanimals.be/adopter-un-animal/animaux-a-adopter/~21520.htm?lng=fr
+
+Kilebo
+Refuge : Waterloo
+Race : Cheval de Trait
+Sexe : Mâle
+Âge : 4 ans
+Lien : https://helpanimals.be/adopter-un-animal/animaux-a-adopter/~24172.htm?lng=fr
+
+============================================================
+
+CHÈVRES À ADOPTER
+
+Magnolia
+Refuge : Waterloo
+Race : Nain
+Sexe : Femelle
+Âge : 3 ans
+Lien : https://helpanimals.be/adopter-un-animal/animaux-a-adopter/~29241.htm?lng=fr
+
+Pocket
+Refuge : Waterloo
+Race : Nain
+Sexe : Mâle
+Âge : Inconnu
+Lien : https://helpanimals.be/adopter-un-animal/animaux-a-adopter/~29272.htm?lng=fr
+
+Sakura
+Refuge : Waterloo
+Race : Croisé Alpin
+Sexe : Femelle
+Âge : Inconnu
+Lien : https://helpanimals.be/adopter-un-animal/animaux-a-adopter/~28814.htm?lng=fr
+
+============================================================
+
+CHIENS À ADOPTER
+
+Luna
+Refuge : Anderlecht
+Race : Croisé Fox Terrier
+Sexe : Mâle
+Âge : 4 ans
+Lien : https://helpanimals.be/adopter-un-animal/animaux-a-adopter/~28866.htm?lng=fr
+
+Simba
+Refuge : Anderlecht
+Race : Berger Allemand
+Sexe : Mâle
+Âge : 1 an
+Lien : https://helpanimals.be/adopter-un-animal/animaux-a-adopter/~29634.htm?lng=fr
+
+Zoro
+Refuge : Anderlecht
+Race : American Staffordshire Terrier
+Sexe : Mâle
+Âge : 4 ans
+Lien : https://helpanimals.be/adopter-un-animal/animaux-a-adopter/~28753.htm?lng=fr
+
+============================================================
+
+COCHONS À ADOPTER
+
+Coline
+Refuge : Braine-le-Château
+Race : Piétran
+Sexe : Femelle
+Âge : 3 ans
+Lien : https://helpanimals.be/adopter-un-animal/animaux-a-adopter/~24039.htm?lng=fr
+
+Franck
+Refuge : Braine-le-Château
+Race : Vietnamien
+Sexe : Mâle
+Âge : 4 ans
+Lien : https://helpanimals.be/adopter-un-animal/animaux-a-adopter/~26181.htm?lng=fr
+
+Gaelle
+Refuge : Braine-le-Château
+Race : Vietnamien
+Sexe : Femelle
+Âge : 7 ans
+Lien : https://helpanimals.be/adopter-un-animal/animaux-a-adopter/~20554.htm?lng=fr
+
+============================================================
+
+DINDES À ADOPTER
+
+Patrick
+Refuge : Braine-le-Château
+Race : Domestique
+Sexe : Mâle
+Âge : 6 ans
+Lien : https://helpanimals.be/adopter-un-animal/animaux-a-adopter/~24079.htm?lng=fr
+
+============================================================
+
+LAPINS À ADOPTER
+
+Gérard
+Refuge : Waterloo
+Race : Nain
+Sexe : Mâle
+Âge : 2 ans
+Lien : https://helpanimals.be/adopter-un-animal/animaux-a-adopter/~29675.htm?lng=fr
+
+============================================================
+
+MOUTONS À ADOPTER
+
+Rondelle
+Refuge : Waterloo
+Race : Croisé Texel
+Sexe : Femelle
+Âge : 3 ans
+Lien : https://helpanimals.be/adopter-un-animal/animaux-a-adopter/~26354.htm?lng=fr
+
+Shorty
+Refuge : Waterloo
+Race : Croisé Noir Du Velay
+Sexe : Mâle
+Âge : Inconnu
+Lien : https://helpanimals.be/adopter-un-animal/animaux-a-adopter/~29122.htm?lng=fr
+
+Vanish
+Refuge : Waterloo
+Race : Laitier Belge
+Sexe : Mâle
+Âge : 3 ans
+Lien : https://helpanimals.be/adopter-un-animal/animaux-a-adopter/~26332.htm?lng=fr
+
+============================================================
+
+MULES À ADOPTER
+
+Lascar
+Refuge : Braine-le-Château
+Race : Hybride
+Sexe : Mâle
+Âge : 5 ans
+Lien : https://helpanimals.be/adopter-un-animal/animaux-a-adopter/~25181.htm?lng=fr
+
+Pop Girl
+Refuge : Braine-le-Château
+Race : Hybride
+Sexe : Femelle
+Âge : 7 ans
+Lien : https://helpanimals.be/adopter-un-animal/animaux-a-adopter/~25182.htm?lng=fr
+
+Topaze
+Refuge : Braine-le-Château
+Race : Croisé
+Sexe : Femelle
+Âge : 30 ans
+Lien : https://helpanimals.be/adopter-un-animal/animaux-a-adopter/~21558.htm?lng=fr
+
+============================================================
+
+OISEAUX À ADOPTER
+
+Justine
+Refuge : Braine-le-Château
+Race : Perruche - Ondulée
+Sexe : Femelle
+Âge : Inconnu
+Lien : https://helpanimals.be/adopter-un-animal/animaux-a-adopter/~29146.htm?lng=fr
+
+Pistache
+Refuge : Braine-le-Château
+Race : Perruche - Ondulée
+Sexe : Femelle
+Âge : 10 ans
+Lien : https://helpanimals.be/adopter-un-animal/animaux-a-adopter/~29323.htm?lng=fr
+
+Vivi
+Refuge : Braine-le-Château
+Race : Perruche - Ondulée
+Sexe : Femelle
+Âge : Inconnu
+Lien : https://helpanimals.be/adopter-un-animal/animaux-a-adopter/~22883.htm?lng=fr
+
+============================================================
+
+PAONS À ADOPTER
+
+Pinpaon
+Refuge : Braine-le-Château
+Race : Paon
+Sexe : Mâle
+Âge : 4 ans
+Lien : https://helpanimals.be/adopter-un-animal/animaux-a-adopter/~27190.htm?lng=fr
+
+============================================================
+
+PONEYS À ADOPTER
+
+Bimbo
+Refuge : Braine-le-Château
+Race : Welsh
+Sexe : Femelle
+Âge : 26 ans
+Lien : https://helpanimals.be/adopter-un-animal/animaux-a-adopter/~28494.htm?lng=fr
+
+Duracel
+Refuge : Braine-le-Château
+Race : Shetland
+Sexe : Mâle
+Âge : 8 ans
+Lien : https://helpanimals.be/adopter-un-animal/animaux-a-adopter/~29000.htm?lng=fr
+
+Toxine
+Refuge : Waterloo
+Race : Welsh
+Sexe : Femelle
+Âge : 37 ans
+Lien : https://helpanimals.be/adopter-un-animal/animaux-a-adopter/~28495.htm?lng=fr
+
+============================================================
+
+POULES À ADOPTER
+
+Cliko
+Refuge : Braine-le-Château
+Race : Croisé Domestique
+Sexe : Mâle
+Âge : Inconnu
+Lien : https://helpanimals.be/adopter-un-animal/animaux-a-adopter/~28001.htm?lng=fr
+
+Hola
+Refuge : Braine-le-Château
+Race : Coucou De Malines
+Sexe : Mâle
+Âge : 1 an
+Lien : https://helpanimals.be/adopter-un-animal/animaux-a-adopter/~27784.htm?lng=fr
+
+Street
+Refuge : Braine-le-Château
+Race : Thaï
+Sexe : Mâle
+Âge : Inconnu
+Lien : https://helpanimals.be/adopter-un-animal/animaux-a-adopter/~27598.htm?lng=fr
+
+============================================================
+
+VACHES À ADOPTER
+
+Agathe
+Refuge : Braine-le-Château
+Race : Blanc Bleu Belge
+Sexe : Femelle
+Âge : 3 ans
+Lien : https://helpanimals.be/adopter-un-animal/animaux-a-adopter/~25629.htm?lng=fr
+
+Brenda
+Refuge : Waterloo
+Race : Mixte
+Sexe : Femelle
+Âge : 14 ans
+Lien : https://helpanimals.be/adopter-un-animal/animaux-a-adopter/~19485.htm?lng=fr
+
+Patricia
+Refuge : Braine-le-Château
+Race : Jersey
+Sexe : Femelle
+Âge : 3 ans
+Lien : https://helpanimals.be/adopter-un-animal/animaux-a-adopter/~24037.htm?lng=fr
