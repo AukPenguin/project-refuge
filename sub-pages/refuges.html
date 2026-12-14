@@ -1,39 +1,331 @@
 <!DOCTYPE html>
 <html lang="fr">
-    <head>
-        <meta charset="UTF-8">
-        <meta name="viewport" content="width=device-width, initial-scale=1.0">
-        <title>Refuges&amp;Compagnons</title>
-        <link rel="icon" href="../assets/favicon.ico" type="image/x-icon">
-        <link rel="stylesheet" href="../style.css">
-    </head>
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Refuges&amp;Compagnons</title>
+    <link rel="icon" href="../assets/favicon.ico" type="image/x-icon">
+    <link rel="stylesheet" href="refuges.css">
+</head>
 
 
-    <body>
+<body>
 
-        <header>
-            <a class="Logo-wrapper" href="#">
-                <img class="logo" src="../assets/logo/logo-refuge.png" alt="Logo Refuges&Compagnons">
-                <span>Refuges&amp;Compagnons</span>
-            </a>
-            <nav class="nav-menu" aria-label="Navigation principale">
-                <a href="../index.html">Home</a>
-                <a href="animaux.html">Animaux</a>
-                <a href="refuges.html" class="selected">Refuges</a>
-                <a href="a-propos.html">A propos</a>
-            </nav>
-        </header>
-        
-        <main>
-        </main>
+    <header>
+        <a class="Logo-wrapper" href="#">
+            <img class="logo" src="../assets/logo/logo-refuge.png" alt="Logo Refuges&Compagnons">
+            <span>Refuges&amp;Compagnons</span>
+        </a>
+        <nav class="nav-menu" aria-label="Navigation principale">
+            <a href="../index.html">Home</a>
+            <a href="animaux.html">Animaux</a>
+            <a href="refuges.html" class="selected">Refuges</a>
+            <a href="a-propos.html">A propos</a>
+        </nav>
+    </header>
 
-        <footer>
-            <a href="">Contact</a>
-            <span>|</span>
-            <a href="">Mentions légales</a>
-            <span>|</span>
-            <a href="">Confidentialité</a>
-        </footer>
+    <main>
+        <div class="feature-section-wrapper">
+            <h1 id="refuges-title">Nos refuges</h1>
+            <p class="nos-refuges">Découvrez nos refuges partenaires, où chaque animal trouve un foyer chaleureux et des
+                soins attentionnés.
+                Nos
+                refuges s'engagent à offrir un environnement sûr et aimant pour tous les animaux, en mettant l'accent
+                sur le
+                bien-être et la réhabilitation. Explorez nos refuges et trouvez votre compagnon idéal dès aujourd'hui !
+            </p>
 
-    </body>
+            <ul class="card-grid">
+
+                <li class="card">
+                    <!-- Animal Sans Logis -->
+                    <h2>Animal Sans Logis</h2>
+                    <img src="../assets/logo/logo-asl.png" alt="Animal Sans Logis">
+                    <h3>Voici un témoignage :</h3>
+                    <h4>DE BELLES NOUVELLES DE PRINCESSE !</h4>
+                    <p>Aujourd’hui, nous avons une très belle nouvelle à vous annoncer : <strong>Princesse a retrouvé une famille !</strong> Il y a quelques jours, elle a rejoint un adorable couple, bien conscient
+                        qu’il faudra lui laisser du temps, de la patience et beaucoup de douceur pour qu’elle prenne
+                        confiance. Nous avons déjà reçu de ses nouvelles et elles sont rassurantes ! Princesse est
+                        encore
+                        un peu craintive, mais elle mange bien, utilise correctement sa litière et prend doucement ses
+                        marques dans son nouveau foyer. Chaque animal a son rythme, et certains ont simplement besoin de
+                        plus de temps que d’autres pour se sentir en sécurité. Un immense merci à ses adoptants de lui
+                        offrir cette chance et de respecter son rythme. Nous souhaitons à Princesse une magnifique
+                        nouvelle vie, remplie d’amour et de sérénité. Merci également à toutes les personnes qui se sont
+                        inquiétées pour elle et qui ont partagé son histoire.</p>
+
+                    <div class="refuge-locations">
+                        <div class="location">
+                            <h3>Chiens</h3>
+                            <p><strong>Adresse :</strong> Enclos Tesniere, 1 – 4122 Neupré (Plainevaux)</p>
+                        </div>
+                        <div class="location">
+                            <h3>Chats</h3>
+                            <p><strong>Adresse :</strong> Rue Tesniere, 13 – 4122 Neupré (Plainevaux)</p>
+                        </div>
+                        <div class="location">
+                            <h3>Contact & Horaires</h3>
+                            <p><strong>Téléphone :</strong> <a href="tel:043714321">04 371 43 21</a></p>
+                            <p><strong>Email :</strong> <a
+                                    href="mailto:info@animalsanslogis.com">info@animalsanslogis.com</a></p>
+                            <p><strong>Horaires :</strong> Uniquement sur RDV (Lundi, mer., jeu., ven. et sam. de 12h à
+                                15h)</p>
+                        </div>
+                    </div>
+
+                    <div class="card-actions">
+                        <a href="https://www.animalsanslogis.be/" target="_blank" rel="noopener noreferrer"
+                            class="image-link"><img src="../assets/img-buttons/visiter.png" alt="">Visitez notre site</a>
+                        <a href="https://www.animalsanslogis.be/nous-aider/" target="_blank"
+                            rel="noopener noreferrer" class="image-link"><img src="../assets/img-buttons/Help.png"
+                                alt="">Aider</a>
+                    </div>
+                </li>
+
+                <li class="card">
+
+                    <!-- HELP ANIMALS -->
+
+                    <h2>Help Animals</h2>
+                    <img src="../assets/logo/logo-helpanimal.png" alt="Help Animals">
+                    <h3>Voici un témoignage :</h3>
+                    <h4>Nos heureuses adoptions…</h4>
+                    <p>Scratch et Ablette sont arrivées chez nous, via l’association ADT. Se sont-ils échappés sans que
+                        personne ne les recherche, ou ont-ils été abandonnés parce qu’ils étaient petits et mignons ?
+                        Leur passé reste un mystère. Lors de nos portes ouvertes, une famille qui avait déjà adopté deux
+                        boucs chez nous il y a un peu plus d’un an a craqué pour ces deux petits zigotos. Elle a décidé
+                        d’agrandir son troupeau, qui compte désormais quatre boucs. Et [...] l’intégration s’est faite
+                        naturellement et tout se passe à merveille ! Quant à Majorette, elle est arrivée chez nous à la
+                        suite d’un sauvetage, elle a rejoint une famille qui venait de perdre l’un de ses deux ânes.
+                        Son compagnon se retrouvait donc seul, et ses adoptants ont rapidement réagi pour lui trouver
+                        une
+                        nouvelle présence. Ils savaient qu’un âne a besoin de vivre avec des congénères et n’ont pas
+                        attendu des mois pour agir. Quelques jours après cette perte, Majorette faisait son entrée dans
+                        leur vie. Et le coup de cœur a été réciproque ! L’entente entre les deux ânes a été immédiate et
+                        tout se passe aujourd’hui très bien. Merci à ces familles de leur avoir ouvert leur porte et le
+                        cœur…</p>
+
+                    <div class="refuge-locations">
+                        <div class="location">
+                            <h3>Refuge Anderlecht</h3>
+                            <p><strong>Adresse :</strong> Rue Bollinckx, 203 – 1070 Anderlecht</p>
+                            <p><strong>Téléphone :</strong> <a href="tel:025234416">02 523 44 16</a></p>
+                            <p><strong>Email :</strong> <a href="mailto:info@helpanimals.be">info@helpanimals.be</a></p>
+                            <p><strong>Horaires :</strong> Lundi à vendredi : 13 h à 17 h | Samedi : 11 h à 17 h (Hors
+                                jours fériés)</p>
+                        </div>
+
+                        <div class="location">
+                            <h3>Refuge Braine-le-Château</h3>
+                            <p><strong>Adresse :</strong> Rue du Bois d'Apechau, 10 – 1440 Braine-le-Château</p>
+                            <p><strong>Téléphone :</strong> <a href="tel:+3222044950">+32 2 204 49 50</a></p>
+                            <p><strong>Email :</strong> <a href="mailto:blc@helpanimals.be">blc@helpanimals.be</a></p>
+                            <p><strong>Horaires :</strong> Lundi à samedi : 13 h à 17 h (Hors dimanche et jours fériés)
+                            </p>
+                        </div>
+
+                        <div class="location">
+                            <h3>Refuge Waterloo</h3>
+                            <p><strong>Adresse :</strong> Rue du Coq, 40 – 1410 Waterloo</p>
+                            <p><strong>Téléphone :</strong> <a href="tel:+3222044950">+32 2 204 49 50</a></p>
+                            <p><strong>Email :</strong> <a href="mailto:blc@helpanimals.be">blc@helpanimals.be</a></p>
+                            <p><strong>Horaires :</strong> Lundi à jeudi : 13 h à 17 h</p>
+                        </div>
+                    </div>
+
+                    <div class="card-actions">
+                        <a href="https://www.helpanimals.be/" target="_blank" rel="noopener noreferrer"
+                            class="image-link"><img src="../assets/img-buttons/visiter.png" alt="">Visitez notre
+                            site</a>
+                        <a href="https://www.helpanimals.be/nous-soutenir/adherer.htm?lng=fr" target="_blank"
+                            rel="noopener noreferrer" class="image-link"><img
+                                src="../assets/img-buttons/Devenir_Membre.png" alt="">Adhésion</a>
+                        <a href="https://www.helpanimals.be/nous-soutenir/benevolat.htm?lng=fr" target="_blank"
+                            rel="noopener noreferrer" class="image-link"><img src="../assets/img-buttons/Bénévolat.png"
+                                alt="">Bénévolat</a>
+                        <a href="https://www.helpanimals.be/nous-soutenir/donations.htm?lng=fr" target="_blank"
+                            rel="noopener noreferrer" class="image-link"><img src="../assets/img-buttons/Donation.png"
+                                alt="">Donation</a>
+                        <a href="https://www.helpanimals.be/nous-soutenir/parrainer-un-animal.htm?lng=fr"
+                            target="_blank" rel="noopener noreferrer" class="image-link"><img
+                                src="../assets/img-buttons/Parrainage.png" alt="">Parrainage</a>
+                        <a href="https://www.helpanimals.be/nous-soutenir/legs-et-testaments.htm?lng=fr" target="_blank"
+                            rel="noopener noreferrer" class="image-link"><img src="../assets/img-buttons/Leg.png"
+                                alt="">Leguer et Testament</a>
+                    </div>
+                </li>
+
+                <li class="card">
+
+                    <!-- Sans collier -->
+
+                    <h2>Sans Collier</h2>
+                    <img src="../assets/logo/logo-sanscollier.png" alt="Sans Collier">
+                    <h4>Voici un témoignage :</h4>
+                    <p>Il y a 3 ans, on s’est dit « viens, on va juste voir » et puis il y avait Buster. Ce regard
+                        intense, ce grognement, cet aboiement. Et moi, un peu surprise mais pas effrayée : « shuuuut mon
+                        grand, tu ne peux mal. Assis mon grand. » Et là, il s’assoit. Comme s’il avait compris. Comme
+                        s’il avait choisi. Ce jour-là, ce n’est pas nous qui avons adopté Buster. C’est lui qui nous a
+                        adoptés. Depuis, ce molosse au cœur tendre nous émerveille chaque jour. Gentil comme pas deux,
+                        éduqué comme un prince, il continue d’apprendre encore et toujours, même à l’aube de ses 7 ans.
+                        Il fait fondre sa vétérinaire Caroline et son ostéopathe Elise, qui ne résistent jamais à une
+                        séance de papouilles. Et oui, il miaule aussi. Ne me demandez pas comment, mais il miaule.
+                        Buster, c’est notre pot de colle à quatre pattes. Notre compagnon de vie. À toutes celles et
+                        ceux
+                        qui cherchent encore, on vous souhaite de trouver votre Buster. Celui qui vous choisira, vous
+                        transformera, et vous aimera sans condition. Elodie, Pierre, Loric et Buster</p>
+
+                    <div class="refuge-locations">
+                        <div class="location">
+                            <h3>Refuge Perwez</h3>
+                            <p><strong>Adresse :</strong> Chaussée de Charleroi, 68 – 1360 Perwez</p>
+                            <p><strong>Téléphone :</strong> <a href="tel:+3281354090">+32 (0) 81 35 40 90</a></p>
+                            <p><strong>Email :</strong> <a href="mailto:info@sanscollier.be">info@sanscollier.be</a></p>
+                            <p><strong>Horaires :</strong> Lundi à samedi : 13 h à 17 h (Hors jours fériés)</p>
+                        </div>
+                    </div>
+
+                    <div class="card-actions">
+                        <a href="https://www.sanscollier.be/" target="_blank" rel="noopener noreferrer"
+                            class="image-link"><img src="../assets/img-buttons/visiter.png" alt="">Visitez notre
+                            site</a>
+                        <a href="https://www.sanscollier.be/benevole/" target="_blank"
+                            rel="noopener noreferrer" class="image-link"><img src="../assets/img-buttons/Bénévolat.png"
+                                alt="">Bénévolat</a>
+                        <a href="https://sanscollier.don-en-ligne.be/b/mon-don" target="_blank"
+                            rel="noopener noreferrer" class="image-link"><img src="../assets/img-buttons/Donation.png"
+                                alt="">Donation</a>
+                        <a href="https://www.sanscollier.be/leguer/" target="_blank"
+                            rel="noopener noreferrer" class="image-link"><img src="../assets/img-buttons/Leg.png"
+                                alt="">Leguer</a>
+                        <a href="https://www.sanscollier.be/parrainage/" target="_blank"
+                            rel="noopener noreferrer" class="image-link"><img
+                                src="../assets/img-buttons/Parrainage.png" alt="">Parrainage</a>
+                        <a href="https://www.sanscollier.be/famille-accueil/" target="_blank"
+                            rel="noopener noreferrer" class="image-link"><img
+                                src="../assets/img-buttons/Famille_daccueil.png" alt="">Famille d'accueil</a>
+                        <a href="https://www.sanscollier.be/faq/#faq-jobs-recrutement" target="_blank"
+                            rel="noopener noreferrer" class="image-link"><img
+                                src="../assets/img-buttons/Recrutement.png" alt="">Recrutement</a>
+                    </div>
+                </li>
+
+                <li class="card">
+
+                    <!-- S.P.A. Charleroi -->
+
+                    <h2>S.P.A. Charleroi</h2>
+                    <img src="../assets/logo/logo-spa.png" alt="S.P.A. Charleroi">
+                    <h4>Voici un témoignage :</h4>
+                    <p>Je vous envoie ce petit message pour vous donner de mes nouvelles… Tout se passe pour le mieux
+                        dans ma nouvelle famille. Je suis très sage. Mes nouveaux parents s’occupent très bien de moi.
+                        Ils m’ont acheté un tas de jouets pour jouer avec moi (je pense qu’ils sont complètement gaga
+                        ???). Mon jeu préféré ? L’épreuve des poteaux, comme dans Koh-Lanta! J’ai aussi droit à des
+                        séances de câlins à n’en plus finir et à des siestes interminables sur les genoux. Côté
+                        nourriture, je trouve qu’ils sont un peu radins (ils pèsent même mes croquettes, vous imaginez
+                        ??). Bon, ils me disent que c’est pour mon bien, que c’est la ration dont j’ai besoin et que,
+                        s’ils m’écoutaient, je finirais par ressembler à Garfield … Je tenais également à vous remercier
+                        du fond du cœur de vous être occupés de moi pendant les quelques jours que j’ai passés au refuge
+                        et de m’avoir trouvé ma famille pour la vie ! Simba</p>
+
+                    <div class="refuge-locations">
+                        <div class="location">
+                            <h3>Refuge Mont-sur-Marchienne</h3>
+                            <p><strong>Adresse :</strong> Rue Jules Ruhl, 211 – 6032 Mont-sur-Marchienne</p>
+                            <p><strong>Téléphone :</strong> <a href="tel:071609311">071 60 93 11</a></p>
+                            <p><strong>Email :</strong> <a href="mailto:info@spa-charleroi.be">info@spa-charleroi.be</a>
+                            </p>
+                            <p><strong>Horaires :</strong> Lun et sam : 10h-17h | Mar-Ven : 13h-17h (Hors jours fériés)
+                            </p>
+                        </div>
+                    </div>
+
+                    <div class="card-actions">
+                        <a href="https://www.spa-charleroi.be/" target="_blank" rel="noopener noreferrer"
+                            class="image-link"><img src="../assets/img-buttons/visiter.png" alt="">Visitez notre site</a>
+                        <a href="https://www.spa-charleroi.be/devenir-benevole.php" target="_blank"
+                            rel="noopener noreferrer" class="image-link"><img src="../assets/img-buttons/Bénévolat.png"
+                                alt="">Bénévolat</a>
+                        <a href="https://www.spa-charleroi.be/faire-un-don-devenir-membre.php" target="_blank"
+                            rel="noopener noreferrer" class="image-link"><img
+                                src="../assets/img-buttons/Devenir_Membre.png" alt="">Devenir membre</a>
+                        <a href="https://www.spa-charleroi.be/paypal.php" target="_blank"
+                            rel="noopener noreferrer" class="image-link"><img src="../assets/img-buttons/Donation.png"
+                                alt="">Donation</a>
+                        <a href="https://www.spa-charleroi.be/devenir-famille-accueil.php" target="_blank"
+                            rel="noopener noreferrer" class="image-link"><img
+                                src="../assets/img-buttons/Famille_daccueil.png" alt="">Famille d'accueil</a>
+                        <a href="https://www.spa-charleroi.be/faire-un-leg.php" target="_blank"
+                            rel="noopener noreferrer" class="image-link"><img src="../assets/img-buttons/Leg.png"
+                                alt="">Leg</a>
+                        <a href="https://www.spa-charleroi.be/votre-testament.php" target="_blank"
+                            rel="noopener noreferrer" class="image-link"><img
+                                src="../assets/img-buttons/Testament.png" alt="">Testament</a>
+                    </div>
+                </li>
+                <li class="card">
+                    <!-- Veeweyde -->
+                    <h2>Veeweyde</h2>
+                    <img src="../assets/logo/logo-veyweyde.png" alt="Veeweyde">
+                    <h4>Voici un témoignage :</h4>
+                    <p>Bonjour à toute l’équipe, C’est moi ! Votre ancien pensionnaire du refuge, Tony Tony Chopper.
+                        Je voulais vous donner quelques nouvelles de ma nouvelle vie. Tout se passe très bien dans ma
+                        nouvelle maison. J’ai trouvé un endroit très confortable pour faire la sieste… apparemment ça
+                        s’appelle « l’ordinateur du travail de mon humaine ». Je crois que c’est très important pour
+                        elle, alors je m’assure de le surveiller de près (et surtout de le garder bien chaud). Je fais
+                        beaucoup de siestes professionnelles, je reçois des caresses, et je commence à me sentir
+                        vraiment
+                        chez moi. Mon humaine dit que je suis un très bon collègue de télétravail, même si je prends
+                        parfois toute la place sur le clavier. Merci de vous être occupés de moi et de m’avoir aidé à
+                        trouver ma famille. Grâce à vous, je profite maintenant d’une vie pleine de siestes, de câlins
+                        et de ronrons. Tony Tony Chopper et ses humains, Arion, Valon et maman &lt;3 &lt;3 &lt;3</p>
+
+                    <div class="refuge-locations">
+                        <div class="location">
+                            <h3>Refuge Bruxelles</h3>
+                            <p><strong>Adresse :</strong> Avenue d’Itterbeek, 600 – 1070 Bruxelles</p>
+                            <p><strong>Téléphone :</strong> <a href="tel:025271050">02 527 10 50</a></p>
+                            <p><strong>Email :</strong> <a href="mailto:info@veeweyde.be">info@veeweyde.be</a></p>
+                            <p><strong>Horaires :</strong> Avec RDV : 10h-16h30 | Sans RDV : 13h-16h30 (Lun-Sam, hors
+                                jours fériés)</p>
+                        </div>
+                    </div>
+
+                    <div class="card-actions">
+                        <a href="https://www.veeweyde.be/" target="_blank" rel="noopener noreferrer"
+                            class="image-link"><img src="../assets/img-buttons/visiter.png" alt="">Visitez notre
+                            site</a>
+                        <a href="https://www.veeweyde.be/devenir-benevole/" target="_blank"
+                            rel="noopener noreferrer" class="image-link"><img src="../assets/img-buttons/Bénévolat.png"
+                                alt="">Bénévolat</a>
+                        <a href="https://www.veeweyde.be/devenez-membre-de-veeweyde/" target="_blank"
+                            rel="noopener noreferrer" class="image-link"><img
+                                src="../assets/img-buttons/Devenir_Membre.png" alt="">Devenir membre</a>
+                        <a href="https://www.veeweyde.be/comment-nous-aider/" target="_blank"
+                            rel="noopener noreferrer" class="image-link"><img src="../assets/img-buttons/Donation.png"
+                                alt="">Donation</a>
+                        <!-- <a href="" target="_blank" rel="noopener noreferrer">Parrainage</a> Il y a plusieurs animaux à parrainer, il faut en choisir un ou quelques-uns comment chien et chat ou je ne sais pas quel genre d'animaux vous preferez -->
+                        <a href="https://www.veeweyde.be/jobs/" target="_blank"
+                            rel="noopener noreferrer" class="image-link"><img
+                                src="../assets/img-buttons/Recrutement.png" alt="">Recrutement</a>
+                        <a href="https://www.veeweyde.be/veeweyde-dans-votre-testament/" target="_blank"
+                            rel="noopener noreferrer" class="image-link"><img
+                                src="../assets/img-buttons/Testament.png" alt="">Testament</a>
+                    </div>
+                </li>
+            </ul>
+        </div>
+    </main>
+
+    <footer>
+        <a href="">Contact</a>
+        <span>|</span>
+        <a href="">Mentions légales</a>
+        <span>|</span>
+        <a href="">Confidentialité</a>
+    </footer>
+
+</body>
+
 </html>
