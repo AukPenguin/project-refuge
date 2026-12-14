@@ -5,6 +5,10 @@
     --color-secondary: #FFD8C2;
     --color-tertiary: #FFF0B3;
     --color-accent:  #7040d8;
+    --color-selection: #ffffff;
+
+    --dialog-title: #5b4a3f;
+    --dialog-text: #595959;
 
     --button-color: #24877f;
     --button-text: #ffffff;
@@ -36,7 +40,7 @@ header {
     display: flex;
     align-items: center;
     justify-content: space-between;
-    flex-wrap: nowrap;
+    flex-wrap: wrap;
 
     gap: 12px;
     padding: 12px 26px;
@@ -82,26 +86,69 @@ footer {
     max-height: 40px;
 }
 
+
+
 .nav-menu {
-    display: flex;
-    flex-wrap: wrap;
-    justify-content: flex-end;
-    align-items: center;
+    display: none;
+    flex-basis: 100%;
+    flex-direction: column;
+    align-items: stretch;
 
-    gap: 12px 20px;
+    gap: 4px;
 
+    text-align: center;
+    
     .selected {
         padding: 6px 8px;
         border-radius: 12px;
-        background-color: blueviolet;
+        background-color: var(--color-selection );
+    }
+    
+    a {
+        padding: 8px;
     }
 }
+
+.nav-toggle {
+    position: absolute;
+
+    margin: 0;
+    opacity: 0;
+}
+.nav-toggle {
+
+    &:focus-visible + .nav-burger {
+        outline: 3px solid var(--color-accent);
+        outline-offset: 2px;
+    }
+
+    &:checked ~ .nav-menu {
+        display: flex;
+    }
+}
+
+.nav-burger {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+
+    padding: 6px 12px;
+
+    border: 2px solid var(--card-border);
+    border-radius: 10px;
+    background-color: var(--card-color);
+    color: black;
+    cursor: pointer;
+
+    font-weight: 600;
+}
+
 
 
     /* Wrapper neutre responsif jusqu'a 1000px */
 .section-wrapper {
     box-sizing: border-box;
-    max-width: 1000px;
+    max-width: 1200px;
 
     margin: 0 auto;
     padding: 28px clamp(16px, 8vw, 80px);
@@ -156,31 +203,39 @@ footer {
 
 
 .hero {
+    text-align: center;
+
     margin: 32px auto;
     padding: clamp(40px, 8vw, 80px) clamp(20px, 6vw, 64px);
 
+    background: url(assets/images/hero-image.png);
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center;
+
+
     border: 2px solid var(--card-border);
     border-radius: 28px;
-    background-color: var(--color-primary);
-    text-align: center;
+    
+    
+    h1 {
+        max-width: 20ch;
+        margin: 0 auto 20px;
+    
+        color: var(--card-text);
+        font-size: clamp(16pt, 5vw, 42pt);
+        line-height: 1.15;
+    }
+    
+    p {
+        max-width: 60ch;
+        margin: 0 auto;
+    
+        font-size: clamp(12pt, 2vw, 14.4pt);
+        line-height: 1.6;
+    }
 }
 
-.hero h1 {
-    max-width: 20ch;
-    margin: 0 auto 20px;
-
-    color: var(--card-text);
-    font-size: clamp(16pt, 5vw, 42pt);
-    line-height: 1.15;
-}
-
-.hero p {
-    max-width: 60ch;
-    margin: 0 auto;
-
-    font-size: clamp(12pt, 2vw, 14.4pt);
-    line-height: 1.6;
-}
 
 
 .featured-animals {
@@ -192,20 +247,25 @@ footer {
     max-width: 848px;
 
     margin: 32px auto;
+
+
+    &> article.animal-card {
+        width: min(100%, 204px);
+        max-width: 204px;
+    }
 }
 
 .animal-card {
-    position: relative;
-
-    box-sizing: border-box;
     display: flex;
-    width: 100%;
-    max-width: 200px;
-    min-height: 300px;
-
+    position: relative;
+    box-sizing: border-box;
     flex-direction: column;
     justify-self: center;
     overflow: hidden;
+
+    width: 100%;
+    max-width: 200px;
+    min-height: 300px;
 
     border: 2px solid var(--card-border);
     border-radius: 12px;
@@ -213,22 +273,32 @@ footer {
 }
 
 .animal-card-media {
-    display: grid;
-    flex: 0 0 auto;
-    width: 100%;
-    aspect-ratio: 4 / 3;
-    place-items: center;
+    display: block;
+    position: relative;
+    align-self: center;
+    overflow: hidden;
 
-    background-color: var(--color-primary);
+    flex: 0 0 auto;
+    width: min(100%, 200px);
+    aspect-ratio: 4 / 3;
+
     color: var(--card-text);
+    background-color: var(--color-primary);
+
     font-size: 10.5pt;
 }
 
 .animal-card-image {
     display: block;
+    position: absolute;
+    object-fit: cover;
+    object-position: center;
+
+    inset: 0;
     width: 100%;
     height: 100%;
-    object-fit: cover;
+    max-width: 200px;
+    max-height: 150px;
 }
 
 .animal-card-info {
@@ -236,57 +306,200 @@ footer {
     padding: 10px 12px 58px;
 
     color: var(--card-text);
+    
+    
+    h3 {
+        margin: 0 0 6px;
+    
+        font-size: 12pt;
+    }
+    
+    p {
+        margin: 0 0 6px;
+    
+        font-size: 10pt;
+        line-height: 1.4;
+    }
+    
+    .animal-details {
+        color: black;
+    }
 }
 
-.animal-card-info h3 {
-    margin: 0 0 6px;
 
-    font-size: 12pt;
-}
-
-.animal-card-info p {
-    margin: 0 0 6px;
-
-    font-size: 10pt;
-    line-height: 1.4;
-}
-
-.animal-card-info .animal-details {
-    color: black;
-}
-
-.animal-card button {
+.animal-card > button {
     position: absolute;
     z-index: 1;
-
-    bottom: 8px;
+    
     left: 50%;
+    bottom: 8px;
     width: 70%;
     min-height: 38px;
-    transform: translateX(-50%);
-
+    
+    color: var(--button-text);
+    background-color: var(--button-color);
     border: 0;
     border-radius: 11px;
-    background-color: var(--button-color);
-    color: var(--button-text);
+    
+    transform: translateX(-50%);
     cursor: pointer;
-
+    
     font-weight: 600;
+    
+    
+    &:hover {
+        background-color: var(--button-focus);
+    }
+    
+    &:focus-visible {
+        outline: 3px solid var(--color-accent);
+        outline-offset: 3px;
+    }
 }
 
-.animal-card button:hover {
-    background-color: var(--button-focus);
+
+
+    /**** Le popup d'un animal utilise <dialog> et ouvre avec un bouton commandfor/command="show-modal" ****/
+.animal-dialog {
+    box-sizing: border-box;
+    overflow-y: auto;
+
+    margin: auto;
+    padding: 24px;
+    width: min(760px, calc(100vw - 32px));
+    max-height: min(560px, calc(100vh - 32px));    
+
+    color: var(--dialog-text);
+    background-color: var(--card-color);
+    border: 2px solid var(--card-border);
+    border-radius: 12px;
+
+    h3 {
+        margin: 0 0 4px;
+
+        color: var(--dialog-title);
+        font-size: 26px;
+        font-weight: 500;
+    }
+
+    p, dl {
+        font-size: 11pt;
+        line-height: 1.5;
+    }
+    
+    &::backdrop {
+        background-color: rgba(0, 0, 0, 0.5);
+    }
+    
+    &[open] {
+        display: grid;
+        grid-template-columns: minmax(0, 1fr);
+        align-items: start;
+        
+        gap: 20px;
+    }
+    
+    .animal-card-media {
+        justify-self: start;
+        border-radius: 8px;
+    }
+
+    dl {
+        display: grid;
+        grid-template-columns: auto minmax(0, 1fr) auto minmax(0, 1fr);
+        gap: 4px 12px;
+    }
+
+    dt {
+        font-weight: 700;
+    }
+
+    dd {
+        margin: 0;
+    }
+}
+
+.animal-dialog-body {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr);
+    
+    gap: 10px 12px;
+
+    min-width: 0;
+    padding: 0;
+    
+    
+    > * {
+        grid-column: 1 / -1;
+        margin: 0;
+    }
+    
+    &> button, &> p > a {
+        display: flex;
+        box-sizing: border-box;
+        justify-content: center;
+        align-items: center;
+        text-align: center;
+        text-decoration: none;
+    
+        width: 100%;
+        min-width: 0;
+        min-height: 44px;
+    
+        margin: 0;
+        padding: 10px 16px;
+    
+        color: var(--button-text);
+        border: 0;
+        border-radius: 11px;
+        
+        cursor: pointer;
+    
+        font-weight: 600;
+        line-height: 1.3;
+    }
+
+    &> button {
+        color: var(--button-focus);
+        border: 2px solid var(--button-color);
+    }
+    
+    &> p {
+    display: flex;
+
+        > a {
+            background-color: var(--button-focus);
+        }
+
+        a:visited {
+            color: var(--button-text);
+        }
+    
+        &> a:hover, &> a:focus-visible, &> button:hover {
+            background-color: #144f4a;
+            text-decoration: none;
+        }
+        
+        &> a:focus-visible, &> button:focus-visible {
+            outline: 3px solid var(--color-accent);
+            outline-offset: 3px;
+        }
+    }
+}
+
+.animal-details {
+    color: var(--dialog-text);
 }
 
 .feature-section {
     margin: 32px;
-}
-
-.content-band-wrapper h2 {
-    margin: 0 0 16px;
-
-    font-size: 18pt;
-    text-align: center;
+    
+    h2 {
+        margin: 0 0 16px;
+    
+        font-size: 18pt;
+        text-align: center;
+    }
 }
 
 .card-grid > .card.card-compact {
@@ -295,18 +508,27 @@ footer {
 }
 
 .card-accent {
-    border: 2px solid var(--card-accent-border);
-    background-color: var(--card-accent-color);
     color: var(--color-accent);
+    background-color: var(--card-accent-color);
+    border: 2px solid var(--card-accent-border);
 
     font-weight: 600;
 }
 
+.featured-animals {
+    grid-template-columns: repeat(auto-fit, minmax(min(100%, 204px), 1fr));
+    max-width: 864px;
+}
+
+.animal-section .animal-layout .featured-animals {
+    grid-template-columns: repeat(auto-fill, minmax(min(100%, 204px), 1fr));
+    max-width: none;
+}
 
 
 
 @media (min-width: 700px) {
-    .content-band-wrapper h2 {
+    .feature-section h2 {
         text-align: left;
     }
 
@@ -317,4 +539,43 @@ footer {
     .card-grid > .card {
         min-height: 104px;
     }
+
+    .animal-dialog[open] {
+        grid-template-columns: 200px minmax(0, 1fr);
+    }
+
+    .animal-dialog-body {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .animal-dialog-body > p:has(> a),
+    .animal-dialog-body > button {
+        grid-column: auto;
+    }
+    
+    .nav-burger {
+        display: none;
+    }
+
+    .nav-menu {
+        display: flex;
+        flex-wrap: nowrap;
+        flex-basis: 0%;
+        flex-direction: row;
+        justify-content: flex-end;
+        align-items: center;
+
+        gap: 12px 20px;
+    }
+
+}
+
+@media (width < 700px) {
+
+
+
+
+
+
+
 }

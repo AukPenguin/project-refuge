@@ -1,30 +1,40 @@
 <!DOCTYPE html>
 <html lang="fr">
-
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Refuges&amp;Compagnons</title>
-    <link rel="icon" href="../assets/favicon.ico" type="image/x-icon">
-    <link rel="stylesheet" href="refuges.css">
-</head>
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Refuges&amp;Compagnons</title>
+        <link rel="icon" href="../assets/favicon.ico" type="image/x-icon">
+        <link rel="stylesheet" href="../style.css">
+        <link rel="stylesheet" href="refuges.css">
+    </head>
 
 
 <body>
 
-    <header>
-        <a class="Logo-wrapper" href="#">
-            <img class="logo" src="../assets/logo/logo-refuge.png" alt="Logo Refuges&Compagnons">
-            <span>Refuges&amp;Compagnons</span>
-        </a>
-        <nav class="nav-menu" aria-label="Navigation principale">
-            <a href="../index.html">Home</a>
-            <a href="animaux.html">Animaux</a>
-            <a href="refuges.html" class="selected">Refuges</a>
-            <a href="a-propos.html">A propos</a>
-        </nav>
-    </header>
-
+        <header>
+            <a class="Logo-wrapper" href="../index.html">
+                <img class="logo" src="../assets/logo/logo-refuge.png" alt="Logo Refuges&Compagnons">
+                <span>Refuges&amp;Compagnons</span>
+            </a>
+                        <input class="nav-toggle" type="checkbox" id="nav-toggle" aria-controls="nav-menu">
+            <label class="nav-burger" for="nav-toggle">
+                <svg aria-hidden="true" width="13px" height="13px" viewBox="-20 -20 40 40">
+                    <path id="burger-menu" stroke="black" stroke-width="1" vector-effect="non-scaling-stroke" shape-rendering="crispEdges" 
+                        d="m 100 -15 l -200 0 m 0 15 l 200 0 m 0 15 l -200 0"
+                    />
+                </svg>
+                Menu
+            </label>
+            <nav class="nav-menu" id="nav-menu" aria-label="Navigation principale">
+                <a href="../index.html">Home</a>
+                <a href="animaux.html">Animaux</a>
+                <a href="refuges.html" class="selected">Refuges</a>
+                <a href="a-propos.html">A&nbsp;propos</a>
+                <a href="contact.html">Contact</a>
+            </nav>
+        </header>
+        
     <main>
         <div class="feature-section-wrapper">
             <h1 id="refuges-title">Nos refuges</h1>
@@ -318,13 +328,13 @@
         </div>
     </main>
 
-    <footer>
-        <a href="">Contact</a>
-        <span>|</span>
-        <a href="">Mentions légales</a>
-        <span>|</span>
-        <a href="">Confidentialité</a>
-    </footer>
+        <footer>
+            <a href="refuges.html">Refuges</a>
+            <span aria-hidden="true">|</span>
+            <a href="contact.html">Contact</a>
+            <span aria-hidden="true">|</span>
+            <a href="">Placeholder</a>
+        </footer>
 
 </body>
 
