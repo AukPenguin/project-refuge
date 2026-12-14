@@ -4,7 +4,11 @@
     --color-primary: #cddeff;
     --color-secondary: #FFD8C2;
     --color-tertiary: #FFF0B3;
-    --color-accent: #7040d8;
+    --color-accent:  #7040d8;
+    --color-selection: #ffffff;
+
+    --dialog-title: #5b4a3f;
+    --dialog-text: #595959;
 
     --button-color: #24877f;
     --button-text: #ffffff;
@@ -18,32 +22,25 @@
 }
 
 body {
+    display: flex;
+    min-height: 100vh;
+    flex-direction: column;
     margin: 0;
-
 
     background-color: var(--page-body);
 }
 
-
-/* .header {
-    display: flex;
-    align-items: center;
-    justify-content: space-between;
-    flex-wrap: wrap;
-
-    gap: 12px;
-    padding: 12px 26px;
-
-    background: #deefeb;
-    border-bottom: 2px solid #bdd8ff;
-    border-radius: 0 0 28px 28px;
+main {
+    flex: 1;
+    margin: 0 20px;
 }
+
 
 header {
     display: flex;
     align-items: center;
     justify-content: space-between;
-    flex-wrap: nowrap;
+    flex-wrap: wrap;
 
     gap: 12px;
     padding: 12px 26px;
@@ -57,25 +54,19 @@ header {
         color: black;
         text-decoration: none;
     }
-} */
+}
 
-header {
+footer {
     display: flex;
-    align-items: stretch;
-    justify-content: space-between;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
     flex-wrap: nowrap;
-    gap: 12px;
 
-    /* plus de padding vertical : c'est le menu qui gère la hauteur,
-       pour que la bulle blanche puisse prendre toute la hauteur */
-    padding: 0 20px;
-    min-height: 84px;
+    gap: clamp(4px, 4vw, 52px);
+    padding: 20px 32px;
 
     background-color: var(--color-primary);
-    border-bottom: 2px solid var(--card-border);
-    /* border-radius: 0 0 40px 40px; seul les coin bas-gauche et bas-droit sont arrondis */
-    /* On peut essayer comme ca pour voir si ca vous plait ou pas ou on peut laisser arrondis mais c'est comme vous voulez les gars. */
-
 
 
     a {
@@ -97,67 +88,59 @@ header {
 }
 
 .nav-menu {
-    display: flex;
-    align-items: stretch;           /* Étire les éléments verticalement */
-    justify-content: flex-end;      /* Place les liens à droite du menu */
-    gap: 5px;
-    font-size: 14px;
+    display: none;
+    flex-basis: 100%;
+    flex-direction: column;
+    align-items: stretch;
 
-    a {
-        display: flex;
-        align-items: center;
-        padding: 10px;
-        white-space: nowrap;   /* interdit le retour à la ligne */
-        flex-shrink: 0;   /* empêche le lien de se compresser */
-    }
+    gap: 4px;
 
-    .selected {
-        position: relative;
-        background-color: var(--page-body);
-        color: black;
-        padding: 6px 14px;
-        border-radius: 12px 12px 0 0;
-        margin-bottom: -2px;    /* Recouvre la bordure du header de 2px */
-
-        &::before, /* Sélectionne le pseudo-élément avant */
-        &::after {
-            content: "";    /* Crée un pseudo-élément vide */
-            position: absolute;   /* Permet de positionner précisément les pseudo-éléments */
-            bottom: 0;
-            width: 12px;
-            height: 12px;
-            pointer-events: none;    /* Empêche les pseudo-éléments de bloquer les clics */
-        }
-
-        &::before { 
-            left: -12px;
-            /* Positionne le pseudo-élément à gauche de l'onglet */
-            background: radial-gradient(circle at 0 0, transparent 12px, var(--page-body) 12px);
-            /* Crée l'arrondi inférieur gauche */
-        }
-
-        &::after {
-            right: -12px;
-            background: radial-gradient(circle at 100% 0, transparent 12px, var(--page-body) 12px);
-            /* Crée l'arrondi inférieur droit */
-        }
-    }
-}
-
-/* .nav-menu {
-    display: flex;
-    flex-wrap: wrap;
-    justify-content: flex-end;
-    align-items: center;
-    gap: 12px 10px;
-    font-size: 14px;
-
+    text-align: center;
+    
     .selected {
         padding: 6px 8px;
         border-radius: 12px;
-        background-color: blueviolet;
+        background-color: var(--color-selection );
     }
-} */
+    
+    a {
+        padding: 8px;
+    }
+}
+
+.nav-toggle {
+    position: absolute;
+
+    margin: 0;
+    opacity: 0;
+}
+.nav-toggle {
+
+    &:focus-visible + .nav-burger {
+        outline: 3px solid var(--color-accent);
+        outline-offset: 2px;
+    }
+
+    &:checked ~ .nav-menu {
+        display: flex;
+    }
+}
+
+.nav-burger {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+
+    padding: 6px 12px;
+
+    border: 2px solid var(--card-border);
+    border-radius: 10px;
+    background-color: var(--card-color);
+    color: black;
+    cursor: pointer;
+
+    font-weight: 600;
+}
 
 h1 {
     padding: 10px 0 0 20px;
@@ -317,29 +300,24 @@ h1 {
     background-color: var(--button-focus);
 }
 
-
-
-footer {
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    text-align: center;
-    flex-wrap: nowrap;
-
-    gap: clamp(4px, 4vw, 52px);
-    padding: 20px 32px;
-
-    background-color: var(--color-primary);
-}
-
-footer a {
-    color: black;
-    text-decoration: none;
-}
-
 @media (min-width: 700px) {
     .content-band-wrapper h2 {
         text-align: left;
+    }
+
+        .nav-burger {
+        display: none;
+    }
+
+    .nav-menu {
+        display: flex;
+        flex-wrap: nowrap;
+        flex-basis: 0%;
+        flex-direction: row;
+        justify-content: flex-end;
+        align-items: center;
+
+        gap: 12px 20px;
     }
 
     .card-grid {
@@ -349,4 +327,4 @@ footer a {
     .card-grid>.card {
         min-height: 104px;
     }
-}
+} 
