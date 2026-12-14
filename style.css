@@ -5,6 +5,7 @@
     --color-secondary: #FFD8C2;
     --color-tertiary: #FFF0B3;
     --color-accent:  #7040d8;
+    --color-selection: #ffffff;
 
     --dialog-title: #5b4a3f;
     --dialog-text: #595959;
@@ -100,7 +101,7 @@ footer {
     .selected {
         padding: 6px 8px;
         border-radius: 12px;
-        background-color: var(--color-accent);
+        background-color: var(--color-selection );
     }
     
     a {
