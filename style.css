@@ -1,3 +1,21 @@
+@font-face {
+    font-family: 'Utile-display';
+    src: url(assets/fonts/UtileDisplay-Regular.otf) format("opentype");
+    font-weight: 400;
+}
+
+@font-face {
+    font-family: 'Utile-display';
+    src: url(assets/fonts/UtileDisplay-Light.otf) format("opentype");
+    font-weight: 300;
+}
+
+@font-face {
+    font-family: 'Montserrat';
+    src: url(assets/fonts/Montserrat.ttf) format("truetype");
+    font-weight: 100 900;
+}
+
 :root {
     --page-body: #ffffff;
 
@@ -10,6 +28,9 @@
     --dialog-title: #5b4a3f;
     --dialog-text: #595959;
 
+    --font-title: 'Utile-display', sans-serif;
+    --font-text: 'Montserrat', sans-serif;
+
     --button-color: #24877f;
     --button-text: #ffffff;
     --button-focus: #1d716b;
@@ -19,6 +40,19 @@
     --card-text: #3867b5;
     --card-accent-color: #dfd6ff;
     --card-accent-border: #c9b9ff;
+
+    --carousel-duration: 40s;
+
+    font-family: var(--font-text);
+}
+
+h1, h2, h3 {
+    font-family: var(--font-title);
+    font-weight: 400;
+}
+
+button, input, summary {
+    font-family: inherit;
 }
 
 body {
@@ -106,6 +140,13 @@ footer {
     
     a {
         padding: 8px;
+
+            /* le not car sinon il prend le selected aussi */
+        &:not(.selected):is(:hover, :focus-visible) {
+            color: var(--color-selection);
+            background-color: var(--card-text);
+            border-radius: 12px;
+        }
     }
 }
 
@@ -203,39 +244,53 @@ footer {
 
 
 .hero {
+    overflow: hidden;
     text-align: center;
 
     margin: 32px auto;
-    padding: clamp(40px, 8vw, 80px) clamp(20px, 6vw, 64px);
+    padding: 0 0 clamp(28px, 5vw, 48px);
 
-    background: url(assets/images/hero-image.png);
-    background-size: cover;
-    background-repeat: no-repeat;
-    background-position: center;
-
-
+    background-color: var(--card-color);
     border: 2px solid var(--card-border);
     border-radius: 28px;
+
     
-    
+    &::before {
+        content: "";
+        display: block;
+        
+        margin: 0 0 clamp(20px, 4vw, 36px);
+        
+
+        aspect-ratio: 2.8 / 1;
+
+        background: url(assets/images/hero-image.png);
+        background-size: cover;
+        background-position: center 46%;
+        background-repeat: no-repeat;
+    }
+
+    h1, p {
+        padding-inline: clamp(20px, 6vw, 64px);
+    }
+
     h1 {
         max-width: 20ch;
         margin: 0 auto 20px;
-    
+
         color: var(--card-text);
         font-size: clamp(16pt, 5vw, 42pt);
         line-height: 1.15;
     }
-    
+
     p {
         max-width: 60ch;
         margin: 0 auto;
-    
+
         font-size: clamp(12pt, 2vw, 14.4pt);
         line-height: 1.6;
     }
 }
-
 
 
 .featured-animals {
@@ -282,7 +337,7 @@ footer {
     width: min(100%, 200px);
     aspect-ratio: 4 / 3;
 
-    color: var(--card-text);
+    color: var(--dialog-text);
     background-color: var(--color-primary);
 
     font-size: 10.5pt;
@@ -305,12 +360,13 @@ footer {
     flex: 1;
     padding: 10px 12px 58px;
 
-    color: var(--card-text);
+    color: var(--dialog-text);
     
     
     h3 {
         margin: 0 0 6px;
     
+        color: var(--dialog-title);
         font-size: 12pt;
     }
     
@@ -322,7 +378,7 @@ footer {
     }
     
     .animal-details {
-        color: black;
+        color: var(--dialog-text);
     }
 }
 
@@ -525,6 +581,74 @@ footer {
     max-width: none;
 }
 
+.featured-animals.carousel {
+    display: flex;
+    overflow-x: auto;
+    scrollbar-width: none;
+
+    gap: 0;
+
+    width: 100%;
+    max-width: 864px;
+}
+
+.carousel::-webkit-scrollbar {
+    display: none;
+}
+
+.carousel-group {
+    display: flex;
+    flex: 0 0 auto;
+    gap: 16px;
+
+    padding-right: 16px;
+
+    animation: carousel-scroll var(--carousel-duration) linear infinite;
+}
+
+.carousel .animal-card {
+    flex: 0 0 204px;
+    width: 204px;
+    max-width: 204px;
+}
+
+.carousel:is(:hover, :focus-within) .carousel-group {
+    animation-play-state: paused;
+}
+
+.carousel-band {
+    box-sizing: border-box;
+    max-width: 1120px;
+
+    margin: 82px auto;
+    padding: 52px clamp(8px, 4vw, 40px);
+
+    background-color: var(--color-secondary);
+    border-radius: 28px;
+}
+
+.carousel-fade {
+    position: relative;
+    max-width: 864px;
+    margin: 0 auto;
+
+    &::after {
+        content: "";
+        position: absolute;
+        inset: 0;
+
+        box-shadow:
+            inset 70px 0 40px -30px var(--color-secondary),
+            inset -70px 0 40px -30px var(--color-secondary);
+
+        pointer-events: none;
+    }
+}
+
+.carousel-band .carousel {
+    margin: 0;
+}
+
 
 
 @media (min-width: 700px) {
@@ -570,12 +694,36 @@ footer {
 
 }
 
-@media (width < 700px) {
+@keyframes carousel-scroll {
+    from {
+        translate: 0;
+    }
 
-
-
-
-
-
-
+    to {
+        translate: -100%;
+    }
 }
+
+@media (prefers-reduced-motion: reduce) {
+    .carousel {
+        scrollbar-width: thin;
+        scroll-snap-type: x proximity;
+    }
+
+    .carousel::-webkit-scrollbar {
+        display: initial;
+    }
+
+    .carousel-group {
+        animation: none;
+    }
+
+    .carousel-group[aria-hidden="true"] {
+        display: none;
+    }
+
+    .carousel .animal-card {
+        scroll-snap-align: start;
+    }
+}
+
