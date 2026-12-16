@@ -1,5 +1,23 @@
+@font-face {
+    font-family: 'Utile-display';
+    src: url(assets/fonts/UtileDisplay-Regular.otf) format("opentype");
+    font-weight: 400;
+}
+
+@font-face {
+    font-family: 'Utile-display';
+    src: url(assets/fonts/UtileDisplay-Light.otf) format("opentype");
+    font-weight: 300;
+}
+
+@font-face {
+    font-family: 'Montserrat';
+    src: url(assets/fonts/Montserrat.ttf) format("truetype");
+    font-weight: 100 900;
+}
+
 :root {
-    --page-body: #ffffff;
+    --page-body: #FFD8C2;
 
     --color-primary: #cddeff;
     --color-secondary: #FFD8C2;
@@ -10,15 +28,31 @@
     --dialog-title: #5b4a3f;
     --dialog-text: #595959;
 
+    --font-title: 'Utile-display', sans-serif;
+    --font-text: 'Montserrat', sans-serif;
+
     --button-color: #24877f;
     --button-text: #ffffff;
     --button-focus: #1d716b;
 
-    --card-color: #ffffff;
-    --card-border: #9cc5ff;
+    --card-color: #ffcfb4;
+    --card-border: #ff9558;
     --card-text: #3867b5;
     --card-accent-color: #dfd6ff;
     --card-accent-border: #c9b9ff;
+
+    --carousel-duration: 40s;
+
+    font-family: var(--font-text);
+}
+
+h1, h2, h3 {
+    font-family: var(--font-title);
+    font-weight: 400;
+}
+
+button, input, summary {
+    font-family: inherit;
 }
 
 body {

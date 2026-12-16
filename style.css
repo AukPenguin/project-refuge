@@ -642,8 +642,8 @@ footer {
         inset: 0;
 
         box-shadow:
-            inset 70px 0 40px -10px var(--color-secondary),
-            inset -70px 0 40px -10px var(--color-secondary);
+            inset 70px 0 30px -10px var(--color-secondary),
+            inset -70px 0 30px -10px var(--color-secondary);
 
         pointer-events: none;
     }
@@ -652,6 +652,9 @@ footer {
 .carousel-band .carousel {
     margin: 0;
 }
+
+
+
 
 
 
