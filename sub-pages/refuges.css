@@ -176,16 +176,28 @@ footer {
     font-weight: 600;
 }
 
+/* Petits et moyens écrans : le titre a la même largeur et la même position
+   que les cartes, et commence au même endroit que le nom des refuges
+   (20px = padding des cartes) */
 h1 {
+    box-sizing: border-box;
+    max-width: 700px;
+    margin: 12px auto 0;
     padding: 10px 0 0 20px;
-    margin: 0;
     font-size: 28px;
+    text-align: left;
+    white-space: nowrap;   /* le titre reste sur une seule ligne */
 }
 
-.nos-refuges {
+/* Petits et moyens écrans : les paragraphes commencent au même endroit que le titre
+   et que le nom des refuges (bord gauche de la carte + 20px de padding) */
+.nos-refuges,
+.feature-section-wrapper > p {
+    box-sizing: border-box;
+    width: min(100%, 560px);                 /* lignes courtes */
+    margin: 12px 0 0 max(0px, calc(50% - 350px)); /* bord gauche de la carte (700px, centrée) */
     padding: 10px 0 0 20px;
-    margin: 0;
-    text-align: justify;
+    text-align: justify;       /* bord gauche identique pour tous les paragraphes, bord droit propre aussi */
 }
 
 /* --- Grille : les cartes sont centrées horizontalement --- */
@@ -256,7 +268,7 @@ h1 {
     display: flex;
     flex-direction: column;
     gap: 10px;
-    margin: 10px 0;
+    margin: 40px 0 10px;   /* plus d'espace entre le texte et la première boîte */
     width: 100%;
 }
 
@@ -433,5 +445,46 @@ h1 {
     /* adresses Chiens et Chats : pas de retour à la ligne */
     .card-grid > .card:first-child .location:nth-child(-n+2) p {
         white-space: nowrap;
+    }
+}
+
+
+/* --- Écrans de 1000px et plus : les cartes font 940px --- */
+@media (min-width: 1000px) {
+    h1 {
+        max-width: 940px;
+    }
+
+    .nos-refuges,
+    .feature-section-wrapper > p {
+        margin-left: calc(50% - 470px);      /* bord gauche de la carte (940px, centrée) */
+    }
+}
+
+/* --- Très grands écrans : la dernière lettre de "Nos refuges" ("s") est placée
+       au même niveau que la première lettre du premier refuge ("A" de
+       Animal Sans Logis). Les paragraphes sont juste en dessous du titre,
+       alignés sur son bord gauche. --- */
+@media (min-width: 1200px) {
+    h1 {
+        width: 150px;           /* largeur du titre : sa fin tombe au-dessus du "A" */
+        max-width: none;
+        padding-left: 0;
+        margin-right: 0;
+        /* 50% - 470px = bord gauche de la carte (940px, centrée)
+           + 20px de padding + ~13px (largeur du "s") - 150px (largeur du titre) */
+        margin-left: calc(50% - 587px);
+        text-align: left;
+    }
+
+    .nos-refuges,
+    .feature-section-wrapper > p {
+        /* le texte part du bord gauche du titre et va jusqu'au bord droit
+           du cadre "Contact & Horaires" (bord droit de la carte - 20px de padding) :
+           (50% + 470px - 20px) - (50% - 587px) = 1037px
+           les lignes suivantes recommencent au même endroit à gauche */
+        width: 1037px;
+        padding-left: 0;
+        margin-left: calc(50% - 587px);      /* même bord gauche que le titre */
     }
 }
