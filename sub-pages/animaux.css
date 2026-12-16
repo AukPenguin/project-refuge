@@ -29,10 +29,21 @@
 
 
 
-    /****       Les Filtres : Rajouter une ligne pour chaque filtre (commun à toutes les catégories).        ****/
-    
-.categories-page:not(:has(#category-all:checked)) .animal-section:has(.filter-1:checked) .animal-card:not(.tag-1),
-.categories-page:not(:has(#category-all:checked)) .animal-section:has(.filter-2:checked) .animal-card:not(.tag-2) {
+    /****       Les Filtres : une ligne par valeur de filtre (Âge, Refuge, Sexe), commune à toutes les catégories.       ****/
+
+/****    check si "Tout afficher" n'est PAS sélectionné          check pour type de filtre            si un sous type est sélectionné, ils ne seront pas affectées       ****/
+.categories-page:not(:has(#category-all:checked)) .animal-section:has(.filter-refuge:checked):not(:has(.filter-veeweyde:checked)) .animal-card.tag-veeweyde,
+.categories-page:not(:has(#category-all:checked)) .animal-section:has(.filter-refuge:checked):not(:has(.filter-spa-charleroi:checked)) .animal-card.tag-spa-charleroi,
+.categories-page:not(:has(#category-all:checked)) .animal-section:has(.filter-refuge:checked):not(:has(.filter-sans-collier:checked)) .animal-card.tag-sans-collier,
+.categories-page:not(:has(#category-all:checked)) .animal-section:has(.filter-refuge:checked):not(:has(.filter-help-animals:checked)) .animal-card.tag-help-animals,
+.categories-page:not(:has(#category-all:checked)) .animal-section:has(.filter-refuge:checked):not(:has(.filter-animal-sans-logis:checked)) .animal-card.tag-animal-sans-logis,
+.categories-page:not(:has(#category-all:checked)) .animal-section:has(.filter-sexe:checked):not(:has(.filter-male:checked)) .animal-card.tag-male,
+.categories-page:not(:has(#category-all:checked)) .animal-section:has(.filter-sexe:checked):not(:has(.filter-femelle:checked)) .animal-card.tag-femelle,
+.categories-page:not(:has(#category-all:checked)) .animal-section:has(.filter-age:checked):not(:has(.filter-age-moins-1:checked)) .animal-card.tag-age-moins-1,
+.categories-page:not(:has(#category-all:checked)) .animal-section:has(.filter-age:checked):not(:has(.filter-age-1-4:checked)) .animal-card.tag-age-1-4,
+.categories-page:not(:has(#category-all:checked)) .animal-section:has(.filter-age:checked):not(:has(.filter-age-5-9:checked)) .animal-card.tag-age-5-9,
+.categories-page:not(:has(#category-all:checked)) .animal-section:has(.filter-age:checked):not(:has(.filter-age-10-plus:checked)) .animal-card.tag-age-10-plus,
+.categories-page:not(:has(#category-all:checked)) .animal-section:has(.filter-age:checked):not(:has(.filter-age-inconnu:checked)) .animal-card.tag-age-inconnu {
     display: none;
 }
 
@@ -282,6 +293,10 @@
     padding: 0;
 
     border: 0;
+}
+
+.filters-card fieldset + fieldset {
+    margin-top: 14px;
 }
 
 .filters-card legend {

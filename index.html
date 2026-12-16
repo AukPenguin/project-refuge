@@ -43,110 +43,304 @@
             </section>
 
 
-                <!-- Section des 4 animeaux mis en avant -->
-            <section class="featured-animals" aria-label="Animaux à adopter">
 
-                <article class="animal-card">
-                    <div class="animal-card-media" aria-label="Photo de l'animal"><img class="animal-card-image" src="/assets/images/Veeweyde/Chiens/Koda.jpg" alt="Koda" loading="lazy"></div>
-                    <div class="animal-card-info">
-                        <h3>Koda</h3>
-                        <p>Refuge : Veeweyde</p>
-                        <p class="animal-details">Berger malinois</p>
-                    </div>
-                    <button type="button" commandfor="dialog-home-1" command="show-modal" aria-label="Plus d'infos sur Koda">Plus d'infos</button>
-                    <dialog class="animal-dialog" id="dialog-home-1" closedby="any" aria-label="Koda">
-                        <div class="animal-card-media"><img class="animal-card-image" src="/assets/images/Veeweyde/Chiens/Koda.jpg" alt="Koda" loading="lazy"></div>
-                        <div class="animal-dialog-body">
-                            <h3>Koda</h3>
-                            <p>Refuge : Veeweyde</p>
-                            <p class="animal-details">Berger malinois</p>
-                            <dl>
-                                <dt>Âge :</dt><dd>1 an</dd>
-                                <dt>Sexe :</dt><dd>Mâle</dd>
-                            </dl>
-                            <p>Description non renseignée.</p>
-                            <p><a target="_blank" rel="noopener noreferrer" aria-label="Voir la fiche d’adoption — Koda" href="https://www.veeweyde.be/adoption/koda/">Voir la fiche d’adoption</a></p>
-                            <button type="button" commandfor="dialog-home-1" command="close" aria-label="Fermer la fiche">Fermer</button>
-                        </div>
-                    </dialog>
-                </article>
+            <div class="carousel-band">
+                <div class="carousel-fade">
 
-                <article class="animal-card">
-                    <div class="animal-card-media" aria-label="Photo de l'animal"><img class="animal-card-image" src="/assets/images/Veeweyde/Chats/Biddik.jpg" alt="Biddik" loading="lazy"></div>
-                    <div class="animal-card-info">
-                        <h3>Biddik</h3>
-                        <p>Refuge : Veeweyde</p>
-                        <p class="animal-details">Européen</p>
-                    </div>
-                    <button type="button" commandfor="dialog-home-2" command="show-modal" aria-label="Plus d'infos sur Biddik">Plus d'infos</button>
-                    <dialog class="animal-dialog" id="dialog-home-2" closedby="any" aria-label="Biddik">
-                        <div class="animal-card-media"><img class="animal-card-image" src="/assets/images/Veeweyde/Chats/Biddik.jpg" alt="Biddik" loading="lazy"></div>
-                        <div class="animal-dialog-body">
-                            <h3>Biddik</h3>
-                            <p>Refuge : Veeweyde</p>
-                            <p class="animal-details">Européen</p>
-                            <dl>
-                                <dt>Âge :</dt><dd>3 ans</dd>
-                                <dt>Sexe :</dt><dd>Femelle</dd>
-                            </dl>
-                            <p>Description non renseignée.</p>
-                            <p><a target="_blank" rel="noopener noreferrer" aria-label="Voir la fiche d’adoption — Biddik" href="https://www.veeweyde.be/adoption/biddik/">Voir la fiche d’adoption</a></p>
-                            <button type="button" commandfor="dialog-home-2" command="close" aria-label="Fermer la fiche">Fermer</button>
-                        </div>
-                    </dialog>
-                </article>
-                
-                <article class="animal-card">
-                    <div class="animal-card-media" aria-label="Photo de l'animal"><img class="animal-card-image" src="/assets/images/HelpAnimals/Oiseaux/Justine.jpg" alt="Justine" loading="lazy"></div>
-                    <div class="animal-card-info">
-                        <h3>Justine</h3>
-                        <p>Refuge : Help Animals — Braine-le-Château</p>
-                        <p class="animal-details">Perruche - Ondulée</p>
-                    </div>
-                    <button type="button" commandfor="dialog-home-3" command="show-modal" aria-label="Plus d'infos sur Justine">Plus d'infos</button>
-                    <dialog class="animal-dialog" id="dialog-home-3" closedby="any" aria-label="Justine">
-                        <div class="animal-card-media"><img class="animal-card-image" src="/assets/images/HelpAnimals/Oiseaux/Justine.jpg" alt="Justine" loading="lazy"></div>
-                        <div class="animal-dialog-body">
-                            <h3>Justine</h3>
-                            <p>Refuge : Help Animals — Braine-le-Château</p>
-                            <p class="animal-details">Perruche - Ondulée</p>
-                            <dl>
-                                <dt>Âge :</dt><dd>Inconnu</dd>
-                                <dt>Sexe :</dt><dd>Femelle</dd>
-                            </dl>
-                            <p>Description non renseignée.</p>
-                            <p><a target="_blank" rel="noopener noreferrer" aria-label="Voir la fiche d’adoption — Justine" href="https://helpanimals.be/adopter-un-animal/animaux-a-adopter/~29146.htm?lng=fr">Voir la fiche d’adoption</a></p>
-                            <button type="button" commandfor="dialog-home-3" command="close" aria-label="Fermer la fiche">Fermer</button>
-                        </div>
-                    </dialog>
-                </article>
+                    <section class="featured-animals carousel" aria-label="Animaux à adopter" aria-roledescription="carrousel">
 
-                <article class="animal-card">
-                    <div class="animal-card-media" aria-label="Photo de l'animal"><img class="animal-card-image" src="/assets/images/S.P.A.Charleroi/Chevaux/Alezane.jpg" alt="Alezane" loading="lazy"></div>
-                    <div class="animal-card-info">
-                        <h3>Alezane</h3>
-                        <p>Refuge : S.P.A. Charleroi</p>
-                        <p class="animal-details">Jument</p>
-                    </div>
-                    <button type="button" commandfor="dialog-home-4" command="show-modal" aria-label="Plus d'infos sur Alezane">Plus d'infos</button>
-                    <dialog class="animal-dialog" id="dialog-home-4" closedby="any" aria-label="Alezane">
-                        <div class="animal-card-media"><img class="animal-card-image" src="/assets/images/S.P.A.Charleroi/Chevaux/Alezane.jpg" alt="Alezane" loading="lazy"></div>
-                        <div class="animal-dialog-body">
-                            <h3>Alezane</h3>
-                            <p>Refuge : S.P.A. Charleroi</p>
-                            <p class="animal-details">Jument</p>
-                            <dl>
-                                <dt>Âge :</dt><dd>20 ans</dd>
-                                <dt>Sexe :</dt><dd>Femelle</dd>
-                            </dl>
-                            <p>Description non renseignée.</p>
-                            <p><a target="_blank" rel="noopener noreferrer" aria-label="Voir la fiche d’adoption — Alezane" href="https://www.spa-charleroi.be/adopter/Jument-ref113006494">Voir la fiche d’adoption</a></p>
-                            <button type="button" commandfor="dialog-home-4" command="close" aria-label="Fermer la fiche">Fermer</button>
+                        <div class="carousel-group">
+
+                            <article class="animal-card">
+                                <div class="animal-card-media" aria-label="Photo de l'animal"><img class="animal-card-image" src="/assets/images/Veeweyde/Chiens/Koda.jpg" alt="Koda" loading="lazy"></div>
+                                <div class="animal-card-info">
+                                    <h3>Koda</h3>
+                                    <p><b>Refuge :</b> Veeweyde</p>
+                                    <p class="animal-details">Berger malinois</p>
+                                </div>
+                                <button type="button" commandfor="dialog-home-1" command="show-modal" aria-label="Plus d'infos sur Koda">Plus d'infos</button>
+                                <dialog class="animal-dialog" id="dialog-home-1" closedby="any" aria-label="Koda">
+                                    <div class="animal-card-media"><img class="animal-card-image" src="/assets/images/Veeweyde/Chiens/Koda.jpg" alt="Koda" loading="lazy"></div>
+                                    <div class="animal-dialog-body">
+                                        <h3>Koda</h3>
+                                        <p><b>Refuge :</b> Veeweyde</p>
+                                        <p class="animal-details">Berger malinois</p>
+                                        <dl>
+                                            <dt>Âge :</dt><dd>1 an</dd>
+                                            <dt>Sexe :</dt><dd>Mâle</dd>
+                                        </dl>
+                                        <p>Description non renseignée.</p>
+                                        <p><a target="_blank" rel="noopener noreferrer" aria-label="Voir la fiche d’adoption — Koda" href="https://www.veeweyde.be/adoption/koda/">Voir la fiche d’adoption</a></p>
+                                        <button type="button" commandfor="dialog-home-1" command="close" aria-label="Fermer la fiche">Fermer</button>
+                                    </div>
+                                </dialog>
+                            </article>
+
+                            <article class="animal-card">
+                                <div class="animal-card-media" aria-label="Photo de l'animal"><img class="animal-card-image" src="/assets/images/Veeweyde/Chats/Biddik.jpg" alt="Biddik" loading="lazy"></div>
+                                <div class="animal-card-info">
+                                    <h3>Biddik</h3>
+                                    <p><b>Refuge :</b> Veeweyde</p>
+                                    <p class="animal-details">Européen</p>
+                                </div>
+                                <button type="button" commandfor="dialog-home-2" command="show-modal" aria-label="Plus d'infos sur Biddik">Plus d'infos</button>
+                                <dialog class="animal-dialog" id="dialog-home-2" closedby="any" aria-label="Biddik">
+                                    <div class="animal-card-media"><img class="animal-card-image" src="/assets/images/Veeweyde/Chats/Biddik.jpg" alt="Biddik" loading="lazy"></div>
+                                    <div class="animal-dialog-body">
+                                        <h3>Biddik</h3>
+                                        <p><b>Refuge :</b> Veeweyde</p>
+                                        <p class="animal-details">Européen</p>
+                                        <dl>
+                                            <dt>Âge :</dt><dd>3 ans</dd>
+                                            <dt>Sexe :</dt><dd>Femelle</dd>
+                                        </dl>
+                                        <p>Description non renseignée.</p>
+                                        <p><a target="_blank" rel="noopener noreferrer" aria-label="Voir la fiche d’adoption — Biddik" href="https://www.veeweyde.be/adoption/biddik/">Voir la fiche d’adoption</a></p>
+                                        <button type="button" commandfor="dialog-home-2" command="close" aria-label="Fermer la fiche">Fermer</button>
+                                    </div>
+                                </dialog>
+                            </article>
+
+                            <article class="animal-card">
+                                <div class="animal-card-media" aria-label="Photo de l'animal"><img class="animal-card-image" src="/assets/images/HelpAnimals/Oiseaux/Justine.jpg" alt="Justine" loading="lazy"></div>
+                                <div class="animal-card-info">
+                                    <h3>Justine</h3>
+                                    <p><b>Refuge :</b> Help Animals — Braine-le-Château</p>
+                                    <p class="animal-details">Perruche - Ondulée</p>
+                                </div>
+                                <button type="button" commandfor="dialog-home-3" command="show-modal" aria-label="Plus d'infos sur Justine">Plus d'infos</button>
+                                <dialog class="animal-dialog" id="dialog-home-3" closedby="any" aria-label="Justine">
+                                    <div class="animal-card-media"><img class="animal-card-image" src="/assets/images/HelpAnimals/Oiseaux/Justine.jpg" alt="Justine" loading="lazy"></div>
+                                    <div class="animal-dialog-body">
+                                        <h3>Justine</h3>
+                                        <p><b>Refuge :</b> Help Animals — Braine-le-Château</p>
+                                        <p class="animal-details">Perruche - Ondulée</p>
+                                        <dl>
+                                            <dt>Âge :</dt><dd>Inconnu</dd>
+                                            <dt>Sexe :</dt><dd>Femelle</dd>
+                                        </dl>
+                                        <p>Description non renseignée.</p>
+                                        <p><a target="_blank" rel="noopener noreferrer" aria-label="Voir la fiche d’adoption — Justine" href="https://helpanimals.be/adopter-un-animal/animaux-a-adopter/~29146.htm?lng=fr">Voir la fiche d’adoption</a></p>
+                                        <button type="button" commandfor="dialog-home-3" command="close" aria-label="Fermer la fiche">Fermer</button>
+                                    </div>
+                                </dialog>
+                            </article>
+
+                            <article class="animal-card">
+                                <div class="animal-card-media" aria-label="Photo de l'animal"><img class="animal-card-image" src="/assets/images/S.P.A.Charleroi/Chevaux/Alezane.jpg" alt="Alezane" loading="lazy"></div>
+                                <div class="animal-card-info">
+                                    <h3>Alezane</h3>
+                                    <p><b>Refuge :</b> S.P.A. Charleroi</p>
+                                    <p class="animal-details">Jument</p>
+                                </div>
+                                <button type="button" commandfor="dialog-home-4" command="show-modal" aria-label="Plus d'infos sur Alezane">Plus d'infos</button>
+                                <dialog class="animal-dialog" id="dialog-home-4" closedby="any" aria-label="Alezane">
+                                    <div class="animal-card-media"><img class="animal-card-image" src="/assets/images/S.P.A.Charleroi/Chevaux/Alezane.jpg" alt="Alezane" loading="lazy"></div>
+                                    <div class="animal-dialog-body">
+                                        <h3>Alezane</h3>
+                                        <p><b>Refuge :</b> S.P.A. Charleroi</p>
+                                        <p class="animal-details">Jument</p>
+                                        <dl>
+                                            <dt>Âge :</dt><dd>20 ans</dd>
+                                            <dt>Sexe :</dt><dd>Femelle</dd>
+                                        </dl>
+                                        <p>Description non renseignée.</p>
+                                        <p><a target="_blank" rel="noopener noreferrer" aria-label="Voir la fiche d’adoption — Alezane" href="https://www.spa-charleroi.be/adopter/Jument-ref113006494">Voir la fiche d’adoption</a></p>
+                                        <button type="button" commandfor="dialog-home-4" command="close" aria-label="Fermer la fiche">Fermer</button>
+                                    </div>
+                                </dialog>
+                            </article>
+
+                            <article class="animal-card">
+                                <div class="animal-card-media" aria-label="Photo de l'animal"><img class="animal-card-image" src="/assets/images/HelpAnimals/Canards/Manua.jpg" alt="Manua" loading="lazy"></div>
+                                <div class="animal-card-info">
+                                    <h3>Manua</h3>
+                                    <p><b>Refuge :</b> Help Animals — Braine-le-Château</p>
+                                    <p class="animal-details">Barbarie</p>
+                                </div>
+                                <button type="button" commandfor="dialog-home-5" command="show-modal" aria-label="Plus d'infos sur Manua">Plus d'infos</button>
+                                <dialog class="animal-dialog" id="dialog-home-5" closedby="any" aria-label="Manua">
+                                    <div class="animal-card-media"><img class="animal-card-image" src="/assets/images/HelpAnimals/Canards/Manua.jpg" alt="Manua" loading="lazy"></div>
+                                    <div class="animal-dialog-body">
+                                        <h3>Manua</h3>
+                                        <p><b>Refuge :</b> Help Animals — Braine-le-Château</p>
+                                        <p class="animal-details">Barbarie</p>
+                                        <dl>
+                                            <dt>Âge :</dt><dd>Inconnu</dd>
+                                            <dt>Sexe :</dt><dd>Femelle</dd>
+                                        </dl>
+                                        <p>Description non renseignée.</p>
+                                        <p><a target="_blank" rel="noopener noreferrer" aria-label="Voir la fiche d’adoption — Manua" href="https://helpanimals.be/adopter-un-animal/animaux-a-adopter/~28599.htm?lng=fr">Voir la fiche d’adoption</a></p>
+                                        <button type="button" commandfor="dialog-home-5" command="close" aria-label="Fermer la fiche">Fermer</button>
+                                    </div>
+                                </dialog>
+                            </article>
+
+                            <article class="animal-card">
+                                <div class="animal-card-media" aria-label="Photo de l'animal"><img class="animal-card-image" src="/assets/images/HelpAnimals/Chevres/Magnolia.jpg" alt="Magnolia" loading="lazy"></div>
+                                <div class="animal-card-info">
+                                    <h3>Magnolia</h3>
+                                    <p><b>Refuge :</b> Help Animals — Waterloo</p>
+                                    <p class="animal-details">Nain</p>
+                                </div>
+                                <button type="button" commandfor="dialog-home-6" command="show-modal" aria-label="Plus d'infos sur Magnolia">Plus d'infos</button>
+                                <dialog class="animal-dialog" id="dialog-home-6" closedby="any" aria-label="Magnolia">
+                                    <div class="animal-card-media"><img class="animal-card-image" src="/assets/images/HelpAnimals/Chevres/Magnolia.jpg" alt="Magnolia" loading="lazy"></div>
+                                    <div class="animal-dialog-body">
+                                        <h3>Magnolia</h3>
+                                        <p><b>Refuge :</b> Help Animals — Waterloo</p>
+                                        <p class="animal-details">Nain</p>
+                                        <dl>
+                                            <dt>Âge :</dt><dd>3 ans</dd>
+                                            <dt>Sexe :</dt><dd>Femelle</dd>
+                                        </dl>
+                                        <p>Description non renseignée.</p>
+                                        <p><a target="_blank" rel="noopener noreferrer" aria-label="Voir la fiche d’adoption suragnolia" href="https://helpanimals.be/adopter-un-animal/animaux-a-adopter/~29241.htm?lng=fr">Voir la fiche d’adoption</a></p>
+                                        <button type="button" commandfor="dialog-home-6" command="close" aria-label="Fermer la fiche">Fermer</button>
+                                    </div>
+                                </dialog>
+                            </article>
+
+                            <article class="animal-card">
+                                <div class="animal-card-media" aria-label="Photo de l'animal"><img class="animal-card-image" src="/assets/images/Veeweyde/Moutons/Brownie.jpg" alt="Brownie" loading="lazy"></div>
+                                <div class="animal-card-info">
+                                    <h3>Brownie</h3>
+                                    <p><b>Refuge :</b> Veeweyde</p>
+                                    <p class="animal-details">Mouton</p>
+                                </div>
+                                <button type="button" commandfor="dialog-home-7" command="show-modal" aria-label="Plus d'infos sur Brownie">Plus d'infos</button>
+                                <dialog class="animal-dialog" id="dialog-home-7" closedby="any" aria-label="Brownie">
+                                    <div class="animal-card-media"><img class="animal-card-image" src="/assets/images/Veeweyde/Moutons/Brownie.jpg" alt="Brownie" loading="lazy"></div>
+                                    <div class="animal-dialog-body">
+                                        <h3>Brownie</h3>
+                                        <p><b>Refuge :</b> Veeweyde</p>
+                                        <p class="animal-details">Mouton</p>
+                                        <dl>
+                                            <dt>Âge :</dt><dd>8 ans</dd>
+                                            <dt>Sexe :</dt><dd>Mâle</dd>
+                                        </dl>
+                                        <p>Description non renseignée.</p>
+                                        <p><a target="_blank" rel="noopener noreferrer" aria-label="Voir la fiche d’adoption suBrownie" href="https://www.veeweyde.be/adoption/brownie/">Voir la fiche d’adoption</a></p>
+                                        <button type="button" commandfor="dialog-home-7" command="close" aria-label="Fermer la fiche">Fermer</button>
+                                    </div>
+                                </dialog>
+                            </article>
+
+                            <article class="animal-card">
+                                <div class="animal-card-media" aria-label="Photo de l'animal"><img class="animal-card-image" src="/assets/images/HelpAnimals/Anes/Anatole.jpg" alt="Anatole" loading="lazy"></div>
+                                <div class="animal-card-info">
+                                    <h3>Anatole</h3>
+                                    <p><b>Refuge :</b> Help Animals — Waterloo</p>
+                                    <p class="animal-details">Croix de Saint-André</p>
+                                </div>
+                                <button type="button" commandfor="dialog-home-8" command="show-modal" aria-label="Plus d'infos sur Anatole">Plus d'infos</button>
+                                <dialog class="animal-dialog" id="dialog-home-8" closedby="any" aria-label="Anatole">
+                                    <div class="animal-card-media"><img class="animal-card-image" src="/assets/images/HelpAnimals/Anes/Anatole.jpg" alt="Anatole" loading="lazy"></div>
+                                    <div class="animal-dialog-body">
+                                        <h3>Anatole</h3>
+                                        <p><b>Refuge :</b> Help Animals — Waterloo</p>
+                                        <p class="animal-details">Croix de Saint-André</p>
+                                        <dl>
+                                            <dt>Âge :</dt><dd>18 ans</dd>
+                                            <dt>Sexe :</dt><dd>Mâle</dd>
+                                        </dl>
+                                        <p>Description non renseignée.</p>
+                                        <p><a target="_blank" rel="noopener noreferrer" aria-label="Voir la fiche d’adoption suAnatole" href="https://helpanimals.be/adopter-un-animal/animaux-a-adopter/~21899.htm?lng=fr">Voir la fiche d’adoption</a></p>
+                                        <button type="button" commandfor="dialog-home-8" command="close" aria-label="Fermer la fiche">Fermer</button>
+                                    </div>
+                                </dialog>
+                            </article>
+
                         </div>
-                    </dialog>
-                </article>
-                
-            </section>
+
+                        <div class="carousel-group" aria-hidden="true">
+
+                            <article class="animal-card">
+                                <div class="animal-card-media" aria-label="Photo de l'animal"><img class="animal-card-image" src="/assets/images/Veeweyde/Chiens/Koda.jpg" alt="Koda" loading="lazy"></div>
+                                <div class="animal-card-info">
+                                    <h3>Koda</h3>
+                                    <p><b>Refuge :</b> Veeweyde</p>
+                                    <p class="animal-details">Berger malinois</p>
+                                </div>
+                                <button type="button" commandfor="dialog-home-1" command="show-modal" tabindex="-1" aria-label="Plus d'infos sur Koda">Plus d'infos</button>
+                            </article>
+
+                            <article class="animal-card">
+                                <div class="animal-card-media" aria-label="Photo de l'animal"><img class="animal-card-image" src="/assets/images/Veeweyde/Chats/Biddik.jpg" alt="Biddik" loading="lazy"></div>
+                                <div class="animal-card-info">
+                                    <h3>Biddik</h3>
+                                    <p><b>Refuge :</b> Veeweyde</p>
+                                    <p class="animal-details">Européen</p>
+                                </div>
+                                <button type="button" commandfor="dialog-home-2" command="show-modal" tabindex="-1" aria-label="Plus d'infos sur Biddik">Plus d'infos</button>
+                            </article>
+
+                            <article class="animal-card">
+                                <div class="animal-card-media" aria-label="Photo de l'animal"><img class="animal-card-image" src="/assets/images/HelpAnimals/Oiseaux/Justine.jpg" alt="Justine" loading="lazy"></div>
+                                <div class="animal-card-info">
+                                    <h3>Justine</h3>
+                                    <p><b>Refuge :</b> Help Animals — Braine-le-Château</p>
+                                    <p class="animal-details">Perruche - Ondulée</p>
+                                </div>
+                                <button type="button" commandfor="dialog-home-3" command="show-modal" tabindex="-1" aria-label="Plus d'infos sur Justine">Plus d'infos</button>
+                            </article>
+
+                            <article class="animal-card">
+                                <div class="animal-card-media" aria-label="Photo de l'animal"><img class="animal-card-image" src="/assets/images/S.P.A.Charleroi/Chevaux/Alezane.jpg" alt="Alezane" loading="lazy"></div>
+                                <div class="animal-card-info">
+                                    <h3>Alezane</h3>
+                                    <p><b>Refuge :</b> S.P.A. Charleroi</p>
+                                    <p class="animal-details">Jument</p>
+                                </div>
+                                <button type="button" commandfor="dialog-home-4" command="show-modal" tabindex="-1" aria-label="Plus d'infos sur Alezane">Plus d'infos</button>
+                            </article>
+
+                            <article class="animal-card">
+                                <div class="animal-card-media" aria-label="Photo de l'animal"><img class="animal-card-image" src="/assets/images/HelpAnimals/Canards/Manua.jpg" alt="Manua" loading="lazy"></div>
+                                <div class="animal-card-info">
+                                    <h3>Manua</h3>
+                                    <p><b>Refuge :</b> Help Animals — Braine-le-Château</p>
+                                    <p class="animal-details">Barbarie</p>
+                                </div>
+                                <button type="button" commandfor="dialog-home-5" command="show-modal" tabindex="-1" aria-label="Plus d'infos sur Manua">Plus d'infos</button>
+                            </article>
+
+                            <article class="animal-card">
+                                <div class="animal-card-media" aria-label="Photo de l'animal"><img class="animal-card-image" src="/assets/images/HelpAnimals/Chevres/Magnolia.jpg" alt="Magnolia" loading="lazy"></div>
+                                <div class="animal-card-info">
+                                    <h3>Magnolia</h3>
+                                    <p><b>Refuge :</b> Help Animals — Waterloo</p>
+                                    <p class="animal-details">Nain</p>
+                                </div>
+                                <button type="button" commandfor="dialog-home-6" command="show-modal" tabindex="-1" aria-label="Plus d'infos sur Magnolia">Plus d'infos</button>
+                            </article>
+
+                            <article class="animal-card">
+                                <div class="animal-card-media" aria-label="Photo de l'animal"><img class="animal-card-image" src="/assets/images/Veeweyde/Moutons/Brownie.jpg" alt="Brownie" loading="lazy"></div>
+                                <div class="animal-card-info">
+                                    <h3>Brownie</h3>
+                                    <p><b>Refuge :</b> Veeweyde</p>
+                                    <p class="animal-details">Mouton</p>
+                                </div>
+                                <button type="button" commandfor="dialog-home-7" command="show-modal" tabindex="-1" aria-label="Plus d'infos sur Brownie">Plus d'infos</button>
+                            </article>
+
+                            <article class="animal-card">
+                                <div class="animal-card-media" aria-label="Photo de l'animal"><img class="animal-card-image" src="/assets/images/HelpAnimals/Anes/Anatole.jpg" alt="Anatole" loading="lazy"></div>
+                                <div class="animal-card-info">
+                                    <h3>Anatole</h3>
+                                    <p><b>Refuge :</b> Help Animals — Waterloo</p>
+                                    <p class="animal-details">Croix de Saint-André</p>
+                                </div>
+                                <button type="button" commandfor="dialog-home-8" command="show-modal" tabindex="-1" aria-label="Plus d'infos sur Anatole">Plus d'infos</button>
+                            </article>
+
+                        </div>
+
+                    </section>
+
+                </div>
+            </div>
 
                 <!-- Section explicative -->
             <section class="feature-section" aria-label="Comment ça marche?">
@@ -159,7 +353,7 @@
                         </li>
                         <li class="card">
                             <h3>2. Comparez</h3>
-                            <p>Filtrez par espèce, âge et refuge</p>
+                            <p>Filtrez par sexe, âge et refuge</p>
                         </li>
                         <li class="card">
                             <h3>3. Contactez</h3>
@@ -170,7 +364,7 @@
             </section>
 
                 <!-- Section des refuges partenaires -->
-            <section class="feature-section" aria-label="Nos refuges partenaires">
+            <section id="partenaires" class="feature-section" aria-label="Nos refuges partenaires">
                 <div class="section-wrapper">
                     <h2>Nos refuges partenaires</h2>
                     <ul class="card-grid">
@@ -188,7 +382,7 @@
         <footer>
             <a href="sub-pages/refuges.html">Refuges</a>
             <span aria-hidden="true">|</span>
-            <a href="sub-pages/contact.html">Contact</a>
+            <a href="sub-pages/a-propos.html#contact">Contact</a>
             <span aria-hidden="true">|</span>
             <a href="">Placeholder</a>
         </footer>
