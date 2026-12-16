@@ -1,0 +1,364 @@
+@font-face {
+    font-family: 'Utile-display';
+    src: url(assets/fonts/UtileDisplay-Regular.otf) format("opentype");
+    font-weight: 400;
+}
+
+@font-face {
+    font-family: 'Utile-display';
+    src: url(assets/fonts/UtileDisplay-Light.otf) format("opentype");
+    font-weight: 300;
+}
+
+@font-face {
+    font-family: 'Montserrat';
+    src: url(assets/fonts/Montserrat.ttf) format("truetype");
+    font-weight: 100 900;
+}
+
+:root {
+    --page-body: #FFD8C2;
+
+    --color-primary: #cddeff;
+    --color-secondary: #FFD8C2;
+    --color-tertiary: #FFF0B3;
+    --color-accent:  #7040d8;
+    --color-selection: #ffffff;
+
+    --dialog-title: #5b4a3f;
+    --dialog-text: #595959;
+
+    --font-title: 'Utile-display', sans-serif;
+    --font-text: 'Montserrat', sans-serif;
+
+    --button-color: #24877f;
+    --button-text: #ffffff;
+    --button-focus: #1d716b;
+
+    --card-color: #ffcfb4;
+    --card-border: #ff9558;
+    --card-text: #3867b5;
+    --card-accent-color: #dfd6ff;
+    --card-accent-border: #c9b9ff;
+
+    --carousel-duration: 40s;
+
+    font-family: var(--font-text);
+}
+
+h1, h2, h3 {
+    font-family: var(--font-title);
+    font-weight: 400;
+}
+
+button, input, summary {
+    font-family: inherit;
+}
+
+body {
+    display: flex;
+    min-height: 100vh;
+    flex-direction: column;
+    margin: 0;
+
+    background-color: var(--page-body);
+}
+
+main {
+    flex: 1;
+    margin: 0 20px;
+}
+
+
+header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: wrap;
+
+    gap: 12px;
+    padding: 12px 26px;
+
+    background-color: var(--color-primary);
+    border-bottom: 2px solid var(--card-border);
+    border-radius: 0 0 28px 28px;
+
+
+    a {
+        color: black;
+        text-decoration: none;
+    }
+}
+
+footer {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    flex-wrap: nowrap;
+
+    gap: clamp(4px, 4vw, 52px);
+    padding: 20px 32px;
+
+    background-color: var(--color-primary);
+
+
+    a {
+        color: black;
+        text-decoration: none;
+    }
+}
+
+.Logo-wrapper {
+    display: flex;
+    align-items: center;
+    gap: 5px;
+    font-size: 14px;
+}
+
+.logo {
+    max-width: 40px;
+    max-height: 40px;
+}
+
+.nav-menu {
+    display: none;
+    flex-basis: 100%;
+    flex-direction: column;
+    align-items: stretch;
+
+    gap: 4px;
+
+    text-align: center;
+    
+    .selected {
+        padding: 6px 8px;
+        border-radius: 12px;
+        background-color: var(--color-selection );
+    }
+    
+    a {
+        padding: 8px;
+    }
+}
+
+.nav-toggle {
+    position: absolute;
+
+    margin: 0;
+    opacity: 0;
+}
+.nav-toggle {
+
+    &:focus-visible + .nav-burger {
+        outline: 3px solid var(--color-accent);
+        outline-offset: 2px;
+    }
+
+    &:checked ~ .nav-menu {
+        display: flex;
+    }
+}
+
+.nav-burger {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+
+    padding: 6px 12px;
+
+    border: 2px solid var(--card-border);
+    border-radius: 10px;
+    background-color: var(--card-color);
+    color: black;
+    cursor: pointer;
+
+    font-weight: 600;
+}
+
+h1 {
+    padding: 10px 0 0 20px;
+    margin: 0;
+    font-size: 28px;
+}
+
+.nos-refuges {
+    padding: 10px 0 0 20px;
+    margin: 0;
+    text-align: justify;
+}
+
+/* --- Styles pour les cartes de refuges et leurs antennes --- */
+.card-grid>.card {
+    max-width: 100%;
+    /* Permet à la carte de prendre toute la largeur de sa colonne sur grand écran */
+    min-height: auto;
+    align-items: stretch;
+    /* Aligne les éléments à l'intérieur de la carte */
+    text-align: left;
+    /* Aligne le texte à gauche pour plus de lisibilité avec les adresses */
+    padding: 20px;
+}
+
+.card img {
+    max-width: 120px;
+    height: auto;
+    margin: 10px 0;
+    display: block;
+}
+
+.card h2 {
+    margin: 10px 0;
+    font-size: 16pt;
+    text-align: left;
+}
+
+.card h3 {
+    margin: 10px 0;
+    font-size: 14pt;
+    text-align: left;
+}
+
+.card h4 {
+    margin: 10px 0;
+    font-size: 12pt;
+    text-align: left;
+}
+
+.card p {
+    margin: 10px 0;
+    font-size: 10pt;
+    text-align: left;
+    text-align: justify;
+
+}
+
+.refuge-locations {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    margin: 10px 0;
+    width: 100%;
+}
+
+.location {
+    background-color: rgba(255, 255, 255, 0.6);
+    border: 1px solid var(--card-border);
+    border-radius: 8px;
+    padding: 10px;
+}
+
+.location h3 {
+    margin: 0 0 10px 0;
+    font-size: 11pt;
+    color: var(--card-text);
+    border-bottom: 1px solid var(--card-border);
+    padding-bottom: 4px;
+}
+
+.location p {
+    margin: 4px 0;
+    font-size: 10pt;
+}
+
+.card a[target="_blank"] {
+    display: inline-block;
+    margin-top: auto;
+    padding: 8px 16px;
+    background-color: var(--button-color);
+    color: var(--button-text);
+    border-radius: 8px;
+    text-align: center;
+    text-decoration: none;
+    font-weight: 600;
+    font-size: 10pt;
+    align-self: center;
+}
+
+.card a[target="_blank"]:hover {
+    background-color: var(--button-focus);
+}
+
+.card-actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    align-items: center;
+
+
+}
+
+.card-actions a {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    padding: 8px 10px;
+    background-color: var(--button-color);
+    color: var(--button-text);
+    border-radius: 8px;
+    text-decoration: none;
+    font-weight: 600;
+    font-size: 10pt;
+    height: 35px;
+    width: auto;
+}
+
+.card-actions a:hover {
+    background-color: var(--button-focus);
+}
+
+.card-actions a.image-link {
+    display: flex;
+    flex-direction: row;
+    justify-content: flex-start;
+    width: auto;
+    height: 35px;
+    gap: 8px;
+    padding: 8px 12px;
+    line-height: normal;
+    text-align: left;
+}
+
+.card-actions a.image-link img {
+    display: block;
+    order: -1;
+    width: 28px;
+    height: 28px;
+    margin: 0;
+    object-fit: contain;
+    flex-shrink: 0;
+}
+
+.card-actions a.image-link:hover {
+    background-color: var(--button-focus);
+}
+
+@media (min-width: 700px) {
+    .content-band-wrapper h2 {
+        text-align: left;
+    }
+
+        .nav-burger {
+        display: none;
+    }
+
+    .nav-menu {
+        display: flex;
+        flex-wrap: nowrap;
+        flex-basis: 0%;
+        flex-direction: row;
+        justify-content: flex-end;
+        align-items: center;
+
+        gap: 12px 20px;
+    }
+
+    .card-grid {
+        grid-template-columns: repeat(auto-fit, minmax(0, 1fr));
+    }
+
+    .card-grid>.card {
+        min-height: 104px;
+    }
+} 
