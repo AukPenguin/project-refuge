@@ -194,7 +194,7 @@ h1 {
 .nos-refuges,
 .feature-section-wrapper > p {
     box-sizing: border-box;
-    width: min(100%, 560px);                 /* lignes courtes */
+    width: min(660px, calc(100vw - 80px)); /* même largeur intérieure que les cartes */
     margin: 12px 0 0 max(0px, calc(50% - 350px)); /* bord gauche de la carte (700px, centrée) */
     padding: 10px 0 0 20px;
     text-align: justify;       /* bord gauche identique pour tous les paragraphes, bord droit propre aussi */
@@ -450,6 +450,15 @@ h1 {
 
 
 /* --- Écrans de 1000px et plus : les cartes font 940px --- */
+@media (min-width: 700px) {
+    .nos-refuges,
+    .feature-section-wrapper > p {
+        width: min(660px, calc(100vw - 80px));
+        padding-left: 20px;
+        margin-left: max(0px, calc(50% - 350px));
+    }
+}
+
 @media (min-width: 1000px) {
     h1 {
         max-width: 940px;
@@ -457,6 +466,7 @@ h1 {
 
     .nos-refuges,
     .feature-section-wrapper > p {
+        width: 900px;
         margin-left: calc(50% - 470px);      /* bord gauche de la carte (940px, centrée) */
     }
 }
@@ -479,12 +489,8 @@ h1 {
 
     .nos-refuges,
     .feature-section-wrapper > p {
-        /* le texte part du bord gauche du titre et va jusqu'au bord droit
-           du cadre "Contact & Horaires" (bord droit de la carte - 20px de padding) :
-           (50% + 470px - 20px) - (50% - 587px) = 1037px
-           les lignes suivantes recommencent au même endroit à gauche */
         width: 1037px;
         padding-left: 0;
-        margin-left: calc(50% - 587px);      /* même bord gauche que le titre */
+        margin-left: calc(50% - 587px);
     }
 }
